@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3B5BDB">
+<title>PHY111 — أسئلة الفيزياء</title>
+<style>:root{--red:#3B5BDB;--red-d:#2F49B8;--coral:#E8697A;--coral-d:#B03A4E;--ink:#1B2430;--ink2:#5A6675;--glass:rgba(255,255,255,.76);--glass2:rgba(255,255,255,.38);--edge:rgba(206,218,232,.9);--r:20px;--blur:16px;--sh:0 10px 30px rgba(70,100,140,.12),0 2px 6px rgba(70,100,140,.06);--inset:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.4)}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{height:100%;margin:0;padding:0}body{font-family:"Segoe UI","Tahoma",system-ui,-apple-system,"Noto Naskh Arabic",sans-serif;color:var(--ink);line-height:1.75;overflow:hidden;background:#F7F9FC}#bg{position:fixed;inset:0;z-index:-2;overflow:hidden;background:linear-gradient(160deg,#F7F9FC 0%,#EDF3FB 40%,#E8F4F3 72%,#F4F8FC 100%)}#bg::before,#bg::after{content:"";position:absolute;inset:-30%;will-change:transform}#bg::before{background:radial-gradient(38% 38% at 22% 24%,rgba(179,208,240,.55),transparent 72%),radial-gradient(42% 42% at 80% 32%,rgba(178,224,226,.5),transparent 72%),radial-gradient(46% 46% at 52% 86%,rgba(198,214,245,.55),transparent 74%);animation:aur1 24s ease-in-out infinite alternate}#bg::after{background:radial-gradient(32% 32% at 68% 74%,rgba(186,228,222,.45),transparent 72%),radial-gradient(36% 36% at 28% 60%,rgba(206,222,244,.4),transparent 72%);animation:aur2 32s ease-in-out infinite alternate}@keyframes aur1{0%{transform:translate3d(-4%,-3%,0) rotate(0) scale(1)}100%{transform:translate3d(5%,4%,0) rotate(7deg) scale(1.14)}}@keyframes aur2{0%{transform:translate3d(3%,4%,0) scale(1.06)}100%{transform:translate3d(-5%,-4%,0) scale(1.2)}}.blobs{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}.blob{position:absolute;border-radius:50%;filter:blur(20px);opacity:.45;will-change:transform}.blob.b1{width:190px;height:190px;left:-60px;top:8%;background:radial-gradient(circle,rgba(186,214,246,.8),transparent 70%);animation:f1 19s ease-in-out infinite}.blob.b2{width:150px;height:150px;right:-50px;top:32%;background:radial-gradient(circle,rgba(244,154,166,.55),transparent 70%);animation:f2 25s ease-in-out infinite}.blob.b3{width:120px;height:120px;left:16%;bottom:12%;background:radial-gradient(circle,rgba(198,214,245,.8),transparent 70%);animation:f3 17s ease-in-out infinite}.blob.b4{width:90px;height:90px;right:14%;bottom:6%;background:radial-gradient(circle,rgba(248,196,202,.55),transparent 70%);animation:f1 27s ease-in-out infinite reverse}@keyframes f1{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(26px,-32px,0) scale(1.14)}}@keyframes f2{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(-28px,24px,0) scale(.92)}}@keyframes f3{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(20px,-20px,0) scale(1.18)}}#screen::-webkit-scrollbar{width:8px}#screen::-webkit-scrollbar-thumb{background:rgba(59,91,219,.28);border-radius:8px}#screen::-webkit-scrollbar-track{background:transparent}.app{max-width:560px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;overflow:hidden;position:relative}.topbar{flex:0 0 auto;display:flex;align-items:center;gap:10px;margin:calc(8px + env(safe-area-inset-top)) 10px 0;padding:10px 14px;border-radius:20px;background:var(--glass);backdrop-filter:blur(var(--blur)) saturate(180%);-webkit-backdrop-filter:blur(var(--blur)) saturate(180%);border:1px solid var(--edge);box-shadow:var(--sh),var(--inset);z-index:20}.backbtn{width:34px;height:34px;flex:0 0 34px;border-radius:12px;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.55);color:var(--ink);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:.25s cubic-bezier(.25,.8,.3,1)}.backbtn.on{opacity:1;pointer-events:auto}.ttl{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.98rem;font-weight:800;letter-spacing:.1px;color:var(--ink)}.badge{direction:ltr;display:flex;align-items:center;gap:3px;font-size:.78rem;padding:6px 12px;border-radius:999px;background:linear-gradient(135deg,rgba(59,91,219,.92),rgba(92,124,250,.95));color:#fff;font-weight:700;box-shadow:0 6px 16px rgba(59,91,219,.35),inset 0 1px 0 rgba(255,255,255,.45)}.badge b{color:#fff;font-size:.86rem}#screen{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(59,91,219,.35) transparent;padding:12px 12px calc(104px + env(safe-area-inset-bottom))}.tabbar{position:absolute;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;display:flex;justify-content:space-around;padding:7px 8px;border-radius:24px;background:rgba(255,255,255,.5);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);border:1px solid var(--edge);box-shadow:0 12px 34px rgba(70,100,140,.22),inset 0 1px 0 rgba(255,255,255,.95)}.tabbtn{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.66rem;color:#4C5765;background:none;border:0;padding:6px 2px;border-radius:16px;cursor:pointer;font-family:inherit;transition:.28s cubic-bezier(.25,.8,.3,1)}.tabbtn .ic{display:grid;place-items:center;width:46px;height:26px;border-radius:11px;transition:.28s cubic-bezier(.25,.8,.3,1)}.tabbtn.on{color:var(--red-d);font-weight:800}.tabbtn.on .ic{background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(255,255,255,.65));box-shadow:0 4px 12px rgba(59,91,219,.22),inset 0 1px 0 #fff;transform:translateY(-1px) scale(1.04)}.screen{animation:sheet .34s cubic-bezier(.25,.8,.3,1)}.screen.back{animation:sheetB .3s cubic-bezier(.25,.8,.3,1)}@keyframes sheet{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@keyframes sheetB{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}.hero,.card,.rev,.row{position:relative;background:var(--glass);backdrop-filter:blur(var(--blur)) saturate(180%);-webkit-backdrop-filter:blur(var(--blur)) saturate(180%);border:1px solid var(--edge);box-shadow:var(--sh),var(--inset)}.hero::before,.card::before,.rev::before,.row::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,0) 38%)}.hero{border-radius:24px;padding:18px;margin-bottom:14px}.hero h1{margin:0 0 4px;font-size:1.16rem;color:#1B2430}.hero p{margin:0;font-size:.82rem;color:var(--ink2)}.ringwrap{display:flex;align-items:center;gap:16px;margin-top:16px}.ring{position:relative;width:92px;height:92px;flex:0 0 92px}.ring svg{transform:rotate(-90deg)}.ring .pct{position:absolute;inset:0;display:grid;place-items:center;font-size:1.04rem;font-weight:800;color:var(--red-d)}.stats{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:8px}.stat{background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.7);border-radius:14px;padding:8px 10px;text-align:center}.stat b{display:block;font-size:1rem;color:var(--ink)}.stat span{font-size:.67rem;color:var(--ink2)}.cta{position:relative;overflow:hidden;width:100%;margin:2px 0 6px;padding:15px;border-radius:18px;border:1px solid rgba(255,255,255,.5);cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:800;color:#fff;background:linear-gradient(135deg,#3B5BDB,#5C7CFA);box-shadow:0 12px 26px rgba(59,91,219,.32),inset 0 1px 0 rgba(255,255,255,.5);transition:.2s cubic-bezier(.25,.8,.3,1)}.cta::after{content:"";position:absolute;top:0;bottom:0;width:45%;left:0;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:translateX(-160%) skewX(-18deg);animation:sheen 5.2s ease-in-out infinite}@keyframes sheen{0%{transform:translateX(-160%) skewX(-18deg)}60%{transform:translateX(320%) skewX(-18deg)}100%{transform:translateX(320%) skewX(-18deg)}}.cta:active{transform:scale(.98)}.cta.ghost{background:rgba(255,255,255,.72);color:var(--red-d);border:1px solid rgba(59,91,219,.3);box-shadow:0 8px 20px rgba(70,100,140,.12),inset 0 1px 0 #fff}.cta.ghost::after{display:none}.h2row{display:flex;align-items:center;gap:10px;margin:18px 4px 10px;font-size:.82rem;font-weight:800;color:var(--ink)}.h2row .ln{flex:1;height:1px;background:rgba(27,36,48,.12)}.row{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--r);margin-bottom:10px;cursor:pointer;transition:transform .22s cubic-bezier(.25,.8,.3,1),box-shadow .22s}.row:active{transform:scale(.985)}.row .num{flex:0 0 42px;height:42px;border-radius:14px;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,#3B5BDB,#5C7CFA);color:#fff;font-size:.96rem;box-shadow:0 6px 14px rgba(59,91,219,.3),inset 0 1px 0 rgba(255,255,255,.4)}.row.coral .num{background:linear-gradient(135deg,#E8697A,#F49AA6);box-shadow:0 6px 14px rgba(232,105,122,.3),inset 0 1px 0 rgba(255,255,255,.5)}.row .txt{flex:1;min-width:0}.row .txt b{display:block;font-size:.92rem;margin-bottom:2px;color:var(--ink)}.row .txt span{display:block;font-size:.72rem;color:var(--ink2)}.row .arw{color:rgba(27,36,48,.25);flex:0 0 auto}.mini{height:5px;border-radius:999px;background:rgba(59,91,219,.13);overflow:hidden;margin-top:7px}.mini i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#E8697A,#F49AA6);transition:width .7s cubic-bezier(.2,.9,.25,1.05)}.empty{text-align:center;color:var(--ink2);font-size:.84rem;padding:30px 10px}.card{border-radius:var(--r);padding:16px;margin:0 0 12px;opacity:0;transform:translateY(20px) scale(.99);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.9,.25,1.04)}.card.in{opacity:1;transform:none}.qhead{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;position:relative}.qnum{font-size:.72rem;font-weight:800;color:#fff;background:linear-gradient(135deg,#3B5BDB,#5C7CFA);padding:2px 10px;border-radius:9px;box-shadow:0 4px 10px rgba(59,91,219,.28)}.tag{font-size:.67rem;padding:2px 9px;border-radius:999px;background:rgba(255,255,255,.6);color:var(--ink2);border:1px solid rgba(255,255,255,.7)}.qen{direction:ltr;text-align:left;font-size:.93rem;color:var(--ink);margin:2px 0 6px;line-height:1.65;position:relative}.qar{font-size:.88rem;color:var(--ink2);margin-bottom:12px;position:relative}.opts{display:grid;gap:8px;position:relative}.opt{direction:ltr;text-align:left;display:flex;gap:10px;align-items:flex-start;padding:12px 13px;border-radius:14px;border:1px solid rgba(255,255,255,.75);background:rgba(255,255,255,.5);cursor:pointer;transition:.18s;font-size:.9rem;color:var(--ink);position:relative;overflow:hidden}.opt:hover{background:rgba(255,255,255,.68)}.opt .k{flex:0 0 24px;height:24px;border-radius:8px;display:grid;place-items:center;font-size:.72rem;font-weight:800;background:rgba(255,255,255,.85);color:var(--ink2);box-shadow:inset 0 1px 0 #fff}.opt .ar{direction:rtl;text-align:right;color:var(--ink2);font-size:.83rem;display:block;margin-top:2px}.opt.right{border-color:rgba(47,158,107,.5);background:rgba(230,246,239,.9)}.opt.right .k{background:#2F9E6B;color:#fff}.opt.wrong{border-color:rgba(194,91,91,.5);background:rgba(251,235,235,.9)}.opt.wrong .k{background:#C25B5B;color:#fff}.opt.locked{cursor:default}.ripple{position:absolute;border-radius:50%;background:rgba(59,91,219,.16);transform:scale(0);pointer-events:none;animation:rip .6s ease-out forwards}@keyframes rip{to{transform:scale(16);opacity:0}}.conf{position:fixed;width:7px;height:7px;border-radius:2px;z-index:60;pointer-events:none;animation:conf .95s cubic-bezier(.2,.7,.3,1) forwards}@keyframes conf{0%{transform:translate3d(0,0,0) rotate(0);opacity:1}100%{transform:translate3d(var(--dx),var(--dy),0) rotate(var(--rot));opacity:0}}.exp{margin-top:12px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.8);border-inline-start:3px solid #2F9E6B;font-size:.87rem;display:none;position:relative}.exp.show{display:block}.exp b{color:#24775A}.exp .en{direction:ltr;text-align:left;color:var(--ink2);font-size:.79rem;margin-top:6px;display:block}.reveal{margin-top:12px;width:100%;padding:12px;border-radius:14px;border:1px solid rgba(255,255,255,.8);background:linear-gradient(135deg,rgba(59,91,219,.14),rgba(92,124,250,.12));color:var(--red-d);font-size:.88rem;font-weight:800;cursor:pointer;font-family:inherit;position:relative;overflow:hidden}.sol{display:none;margin-top:12px;padding:13px 14px;border-radius:14px;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.8);font-size:.88rem;position:relative}.sol.show{display:block}.sol .step{margin:7px 0;padding-inline-start:15px;position:relative}.sol .step::before{content:"•";position:absolute;inset-inline-start:2px;color:var(--red);font-weight:800}.sol .fin{margin-top:10px;padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.9);color:var(--ink);font-weight:700;font-size:.88rem}.badge.pulse{animation:chipPulse .5s ease}@keyframes chipPulse{0%{transform:scale(1)}45%{transform:scale(1.12)}100%{transform:scale(1)}}.rev{border-radius:22px;padding:18px 16px;margin:0 0 16px}.revhead{display:flex;align-items:center;gap:9px;font-size:1rem;font-weight:800;margin-bottom:6px;color:var(--ink);position:relative}.revhead .dot{width:4px;height:18px;border-radius:3px;background:linear-gradient(180deg,#3B5BDB,#5C7CFA)}.revintro{font-size:.84rem;color:var(--ink2);line-height:1.9;margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid rgba(27,36,48,.08);position:relative}.revsec{margin:16px 0 4px;position:relative}.revsec .lbl{display:flex;align-items:center;gap:7px;font-size:.8rem;font-weight:800;color:var(--coral-d);margin-bottom:10px}.revsec .lbl i{font-style:normal;display:inline-flex;align-items:center;color:var(--coral)}.fml{display:grid;grid-template-columns:repeat(auto-fit,minmax(146px,1fr));gap:9px}.fml .fc{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);border-radius:14px;padding:12px 10px;text-align:center;transition:.2s;box-shadow:inset 0 1px 0 rgba(255,255,255,.9)}.fml .fc b{display:block;direction:ltr;font-family:"Consolas",monospace;font-size:.98rem;font-weight:700;color:var(--ink);line-height:1.5}.fml .fc span{display:block;font-size:.72rem;color:var(--ink2);margin-top:4px}.laws{list-style:none;margin:0;padding:0;display:grid;gap:8px}.laws li{position:relative;padding-block:11px;padding-inline:34px 14px;border-radius:13px;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.75);font-size:.85rem;line-height:1.85}.laws li::before{content:"";position:absolute;inset-inline-start:14px;top:16px;width:6px;height:6px;border-radius:50%;background:var(--coral)}.tips{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:tip}.tips li{counter-increment:tip;position:relative;padding-block:11px;padding-inline:44px 14px;border-radius:13px;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.75);font-size:.85rem;line-height:1.85}.tips li::before{content:counter(tip);position:absolute;inset-inline-start:10px;top:11px;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;font-size:.74rem;font-weight:800;color:#fff;background:linear-gradient(135deg,#E8697A,#F49AA6);box-shadow:0 4px 10px rgba(232,105,122,.28)}.ex{margin-top:16px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);font-size:.82rem;line-height:1.9}.ex b{color:var(--ink);font-size:.75rem;display:block;margin-bottom:3px}.ex code{background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.9);color:var(--ink);padding:1px 6px;border-radius:6px;direction:ltr;display:inline-block}.mono{font-family:"Consolas",monospace;background:rgba(255,255,255,.65);padding:1px 6px;border-radius:6px;direction:ltr;display:inline-block;font-size:.86em}.figs{display:grid;gap:10px}.fig{margin:0;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.85);border-radius:14px;padding:10px 10px 8px}.fig.inline{margin:0 0 12px}.fig svg{width:100%;height:auto;display:block}.fig figcaption{font-size:.74rem;color:var(--ink2);margin-top:7px;text-align:center;line-height:1.7}.dwrap{margin:0 0 4px}.dtop{position:relative;background:var(--glass);backdrop-filter:blur(var(--blur)) saturate(180%);-webkit-backdrop-filter:blur(var(--blur)) saturate(180%);border:1px solid var(--edge);box-shadow:var(--sh),var(--inset);border-radius:22px;padding:16px}.dttl{display:flex;align-items:center;gap:9px;font-size:1rem;font-weight:800;color:var(--ink)}.dttl .dot{width:4px;height:18px;border-radius:3px;background:linear-gradient(180deg,#E8697A,#F49AA6)}.dintro{font-size:.83rem;color:var(--ink2);line-height:1.9;margin:8px 0 12px}.didx{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}.didx::-webkit-scrollbar{display:none}.dchip{flex:0 0 auto;font-family:inherit;font-size:.74rem;font-weight:700;padding:7px 12px;border-radius:999px;cursor:pointer;background:rgba(255,255,255,.7);border:1px solid var(--edge);color:var(--ink)}.dchip:active{transform:scale(.96)}.dsec{display:flex;align-items:center;gap:9px;margin:20px 4px 10px;font-size:.9rem;font-weight:800;color:var(--ink);scroll-margin-top:8px}.dsec .dn{flex:0 0 auto;font-size:.7rem;font-weight:800;color:#fff;padding:4px 11px;border-radius:999px;background:linear-gradient(135deg,#E8697A,#F49AA6);box-shadow:0 4px 10px rgba(232,105,122,.28)}.dcard{position:relative;background:var(--glass);backdrop-filter:blur(var(--blur)) saturate(180%);-webkit-backdrop-filter:blur(var(--blur)) saturate(180%);border:1px solid var(--edge);box-shadow:var(--sh),var(--inset);border-radius:var(--r);padding:14px;margin-bottom:11px;opacity:0;transform:translateY(12px);transition:opacity .45s ease,transform .45s cubic-bezier(.25,.8,.3,1)}.dcard.in{opacity:1;transform:none}.dcard::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.4),rgba(255,255,255,0) 34%)}.dhead{display:flex;align-items:center;gap:9px;margin-bottom:9px;position:relative}.dhead .dn2{flex:0 0 32px;height:32px;border-radius:11px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:.9rem;background:linear-gradient(135deg,#3B5BDB,#5C7CFA);box-shadow:0 6px 14px rgba(59,91,219,.3)}.dhead .dt{flex:1;min-width:0}.dhead .dt b{display:block;font-size:.9rem;color:var(--ink);line-height:1.4}.dhead .dt em{display:block;font-style:normal;font-size:.7rem;color:var(--ink2);direction:ltr;text-align:right}.dbadge{flex:0 0 auto;font-size:.68rem;font-weight:800;padding:4px 11px;border-radius:999px;direction:ltr}.dbadge.vec{background:rgba(59,91,219,.12);color:#2F49B8;border:1px solid rgba(59,91,219,.22)}.dbadge.sca{background:rgba(232,105,122,.15);color:var(--coral-d);border:1px solid rgba(232,105,122,.28)}.dlead{font-size:.78rem;color:var(--ink2);margin:2px 0 7px;position:relative}.dkeys{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;position:relative}.dkeys span{direction:ltr;font-size:.75rem;padding:5px 9px;border-radius:10px;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.85);color:var(--ink)}.dmarks{font-size:.82rem;color:var(--ink);margin:0 0 9px;position:relative}.dform{display:grid;gap:7px;position:relative}.dform .fc{background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.85);border-radius:12px;padding:10px 12px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.9)}.dform .fc b{display:block;direction:ltr;font-family:"Consolas",monospace;font-size:.9rem;font-weight:700;color:var(--ink);line-height:1.6}.dnote2{font-size:.8rem;color:var(--ink2);margin:8px 0 0;position:relative;line-height:1.8}.dex{margin-top:10px;padding:11px 13px;border-radius:13px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);position:relative}.dex .lbl{font-size:.72rem;font-weight:800;color:var(--coral-d);margin-bottom:6px}.dex .st{direction:ltr;text-align:left;font-family:"Consolas",monospace;font-size:.86rem;color:var(--ink);line-height:1.85}.dex .fin{margin-top:8px;display:inline-block;direction:ltr;font-weight:800;font-size:.88rem;color:var(--ink);background:rgba(59,91,219,.1);border:1px solid rgba(59,91,219,.2);border-radius:9px;padding:4px 12px}.dsub{margin-top:11px;padding-top:11px;border-top:1px dashed rgba(27,36,48,.12);position:relative}.dsub b{display:block;font-size:.82rem;color:var(--ink);margin-bottom:7px}.dnote{display:flex;gap:8px;align-items:flex-start;margin-top:10px;padding:10px 12px;border-radius:12px;position:relative;background:rgba(59,91,219,.07);border:1px solid rgba(59,91,219,.16);font-size:.8rem;color:var(--ink);line-height:1.8}.dnote .ic{color:var(--red);flex:0 0 auto;margin-top:2px}.dtr3{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:12px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);margin-bottom:7px}.dtr3 .nm{flex:1;direction:ltr;text-align:left;font-size:.82rem;font-weight:700;color:var(--ink)}.dtr3 .sym{direction:ltr;font-family:"Consolas",monospace;font-size:.82rem;color:var(--ink2);background:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.9);border-radius:8px;padding:2px 9px}.dmem{margin-top:12px}.dmem .lbl{font-size:.74rem;font-weight:800;color:var(--coral-d);margin-bottom:7px}.dmem .mi{font-size:.82rem;color:var(--ink);padding:7px 11px;border-radius:10px;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.75);margin-bottom:6px;line-height:1.7}.dbtn{font-family:inherit;font-size:.76rem;font-weight:800;color:var(--red-d);background:rgba(255,255,255,.7);border:1px solid rgba(59,91,219,.25);border-radius:999px;padding:7px 14px;margin:2px 0 10px;cursor:pointer}.dtbl.q2 .dtr{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:9px 11px;border-radius:12px;margin-bottom:6px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);font-size:.79rem;position:relative}.dtbl.q2 .dtr.h{background:transparent;border:0;padding:0 11px;font-size:.7rem;font-weight:800;color:var(--ink2)}.dtbl.q2 .q{direction:ltr;text-align:right;font-weight:700;color:var(--ink)}.dtbl.q2 .a{color:var(--ink2);text-align:right}.dtbl.q2.blur .dtr:not(.h) .a{filter:blur(5px);opacity:.8}.dlaw{padding:0 0 2px}.dlaw+.dlaw{margin-top:13px;padding-top:12px;border-top:1px dashed rgba(27,36,48,.12)}.dlh{display:flex;align-items:baseline;gap:8px;margin-bottom:7px}.dlh b{font-size:.84rem;color:var(--ink)}.dlh em{font-style:normal;font-size:.72rem;color:var(--ink2);direction:ltr}@media (min-width:700px){.app{max-width:720px}.topbar{margin-inline:16px}#screen{padding:14px 16px calc(108px + env(safe-area-inset-bottom))}}@media (min-width:1000px){html{font-size:17px}.app{max-width:1120px}.topbar{margin:calc(10px + env(safe-area-inset-top)) 22px 0;padding:12px 18px;border-radius:22px}#screen{padding:18px 22px calc(112px + env(safe-area-inset-bottom))}#screen>.screen{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}#screen>.screen>*{margin:0}.hero,.h2row,.cta,.rev,.dtop,.dsec,.empty,.ex{grid-column:1/-1}.dwrap{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.dwrap>*{margin:0}.dtop,.dsec{grid-column:1/-1}.figs{grid-template-columns:1fr 1fr}.tabbar{left:50%;right:auto;transform:translateX(-50%);width:520px}.hero{padding:22px;display:grid;grid-template-columns:1fr auto;column-gap:26px;align-items:center}.hero h1,.hero p{grid-column:1}.hero .ringwrap{grid-column:2;grid-row:1/span 2;margin:0}.stats{min-width:330px}.hero h1{font-size:1.4rem}.qen{font-size:.95rem}.rev{padding:20px}}@media (min-width:1400px){.app{max-width:1240px}#screen{padding:22px 26px calc(112px + env(safe-area-inset-bottom))}}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card,.dcard{opacity:1!important;transform:none!important}.blob,#bg::before,#bg::after{display:none}}@media (max-width:380px){.qen{font-size:.88rem}.opt{font-size:.86rem}#screen{padding:10px 10px calc(100px + env(safe-area-inset-bottom))}}</style>
+</head>
+<body>
+<div id="bg"></div>
+<div class="blobs"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i></div>
+<div class="app">
+  <header class="topbar">
+    <button class="backbtn" id="backBtn" aria-label="رجوع"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+    <div class="ttl" id="ttl">الرئيسية</div>
+    <div class="badge" id="badge"><b id="scoreNow">0</b><span>/</span><span id="scoreTot">0</span></div>
+  </header>
+  <main id="screen"></main>
+  <nav class="tabbar" id="tabbar"></nav>
+</div>
+<script>
+const CH = [];
+CH.push({
+n:1,num:'١',short:'الوحدات والأبعاد',ar:'شابتر ١ · الوحدات والأبعاد',en:'Chapter 1 · Introduction to Units and Dimensions',
+rev:{intro:'الشابتر ده كله عن الوحدات والأبعاد، والأسئلة بتلف حول فكرتين: إيه وحدة الكمية المشتقة، وهل المعادلة متوازنة في البُعد.',
+formulas:[
+{f:'[v] = [LT⁻¹]',d:'أبعاد السرعة'},
+{f:'[a] = [LT⁻²]',d:'أبعاد العجلة'},
+{f:'[F] = [MLT⁻²]',d:'أبعاد القوة'},
+{f:'[P] = [ML⁻¹T⁻²]',d:'أبعاد الضغط'},
+{f:'[E] = [ML²T⁻²]',d:'أبعاد الشغل والطاقة'},
+{f:'[Power] = [ML²T⁻³]',d:'أبعاد القدرة'}],
+laws:['أي كمية مشتقة بتيجي من ضرب أو قسمة الكميات الأساسية، فبُعدها بيتكوّن من <b>M</b> و <b>L</b> و <b>T</b> بس.',
+'في أي معادلة الطرفين لازم يكونوا نفس البُعد، وما ينفعش تجمع أو تطرح كميتين مختلفين في البُعد.',
+'الأرقام والزوايا بلا أبعاد — لكن الزاوية ليها وحدة (درجة أو راديان)، فالوحدة مش دليل على وجود بُعد.'],
+tips:['اسأل نفسك الأول: الكمية دي وحدة إيه؟ لو افتكرت القانون (زي <span class="mono">P = F/A</span>) تطلع البُعد في سطر.',
+'في القسمة الأُس بيطرح: <span class="mono">F/A = MLT⁻² ÷ L² = ML⁻¹T⁻²</span>.',
+'متلخبطش بين البُعد والوحدة: متر وقدم نفس البُعد، لكن الراديان مالهوش بُعد أصلًا.',
+'لو المعادلة فيها جمع، يبقى كل حد لازم يكون نفس البُعد — ده أسرع اختبار.'],
+ex:'<code>P = F/A = MLT⁻² / L² = ML⁻¹T⁻²</code> — نفس بُعد الطاقة على الحجم.'},
+items:[
+{id:'p1',t:'prob',tag:'مثال من الشرح',q:'Derive the units of force, energy and pressure from the fundamental units.',qar:'استنتج وحدة القوة، ووحدة الطاقة، ووحدة الضغط من الوحدات الأساسية.',
+sol:[
+'القوة <b>Force</b>: من قانون نيوتن التاني <span class="mono">F = m·a</span> → الوحدة = <span class="mono">kg × m/s² = kg·m/s²</span> يعني <b>newton (N)</b>.',
+'الطاقة <b>Energy</b>: الشغل <span class="mono">W = F × d</span> → الوحدة = <span class="mono">N × m = kg·m²/s²</span> يعني <b>joule (J)</b>.',
+'الضغط <b>Pressure</b>: <span class="mono">P = F/A</span> → الوحدة = <span class="mono">N/m² = kg/(m·s²)</span> يعني <b>pascal (Pa)</b>.'
+],fin:'N = kg·m/s² · J = kg·m²/s² · Pa = kg/(m·s²)'},
+{id:'p2',t:'prob',tag:'Example 2',q:'Verify the correctness of the velocity law: v = v₀ + a t',qar:'تحقق من صحة قانون السرعة <span class="mono">v = v₀ + a t</span> باستخدام الأبعاد.',
+sol:['<b>LHS</b> (الطرف الأيسر): <span class="mono">[v] = [LT⁻¹]</span>.',
+'<b>RHS</b> (الطرف الأيمن): <span class="mono">[v₀] + [a t] = [LT⁻¹] + [LT⁻²][T] = [LT⁻¹]</span>.',
+'الحدّين في اليمين نفس البُعد، والطرفين متساويين → القانون صحيح.'],fin:'الطرفين [LT⁻¹] → المعادلة صحيحة ✓'},
+{id:'m1',t:'mcq',q:'The dimensions of pressure is:',qar:'أبعاد الضغط هي:',opts:[{t:'[MLT⁻²]',ar:'وحدة القوة'},{t:'[ML⁻¹T⁻²]',ar:''},{t:'[ML²T⁻²]',ar:'وحدة الطاقة'},{t:'[MLT⁻¹]',ar:'وحدة كمية الحركة'}],c:1,exp:'الضغط = <span class="mono">F/A</span> → <span class="mono">MLT⁻² ÷ L² = ML⁻¹T⁻²</span>. نفس بُعد الطاقة على الحجم.',expEn:'P = F/A = MLT⁻² / L² = ML⁻¹T⁻²'},
+{id:'m2',t:'mcq',q:'The dimension of pressure is the same as:',qar:'بُعد الضغط يساوي بُعد:',opts:[{t:'Energy',ar:'طاقة'},{t:'Energy per unit volume',ar:'طاقة على وحدة الحجم'},{t:'Acceleration',ar:'عجلة'},{t:'Force',ar:'قوة'}],c:1,exp:'الطاقة/الحجم = <span class="mono">ML²T⁻² ÷ L³ = ML⁻¹T⁻²</span> = نفس بُعد الضغط بالظبط.',expEn:'E/V = ML²T⁻²/L³ = ML⁻¹T⁻²'},
+{id:'m3',t:'mcq',q:'The dimensional formula of acceleration is:',qar:'الصيغة البُعدية للعجلة هي:',opts:[{t:'MLT⁻²',ar:'ده بُعد القوة'},{t:'ML⁻¹T⁻²',ar:'ده بُعد الضغط'},{t:'MLT⁻³',ar:'ده بُعد القدرة/الطول'},{t:'M⁰LT⁻²',ar:''}],c:3,exp:'العجلة = سرعة/زمن = <span class="mono">LT⁻¹ ÷ T = LT⁻²</span>، ومالهاش كتلة فأسها في M = 0 → <span class="mono">M⁰LT⁻²</span>.',expEn:'a = v/t = LT⁻² (no mass)'},
+{id:'m4',t:'mcq',q:'If the modulus of elasticity is given by the relation F/A, then its dimensional formula is:',qar:'لو معامل المرونة = F/A، فالصيغة البُعدية ليه هي:',opts:[{t:'ML⁻¹T⁻²',ar:''},{t:'MLT⁻²',ar:''},{t:'ML²T⁻²',ar:''},{t:'ML⁻²T⁻²',ar:''}],c:0,exp:'<span class="mono">F/A = MLT⁻² / L² = ML⁻¹T⁻²</span> — بالظبط زي الضغط، لأن الاتنين قوة على مساحة.',expEn:'F/A = ML⁻¹T⁻²'},
+{id:'m5',t:'mcq',q:'The volume of a cube in m³ is numerically equal to its surface area in m². The volume of the cube is:',qar:'حجم مكعب (بالمتر المكعب) بيساوي عدديًا مساحة سطحه (بالمتر المربع). الحجم كام؟',opts:[{t:'64 m³',ar:''},{t:'1000 m³',ar:''},{t:'216 m³',ar:''},{t:'512 m³',ar:''}],c:2,exp:'خلي ضلع المكعب <span class="mono">L</span>: الحجم <span class="mono">L³</span> ومساحة السطح <span class="mono">6L²</span>. نساويهم: <span class="mono">L³ = 6L² → L = 6 m</span> → الحجم <span class="mono">6³ = 216 m³</span>.',expEn:'L³ = 6L² ⇒ L = 6 ⇒ V = 216 m³'},
+{id:'m6',t:'mcq',q:'If the displacement of a particle is given by x = A² sin²(kt), where t is time, the unit of k is:',qar:'لو الإزاحة <span class="mono">x = A² sin²(kt)</span> و t بالثواني، فوحدة k إيه؟',opts:[{t:'radian',ar:'راديان'},{t:'meter',ar:'متر'},{t:'hertz',ar:'هرتز'},{t:'second',ar:'ثانية'}],c:2,exp:'اللي جوه الـ <span class="mono">sin</span> لازم يكون بلا بُعد، يعني <span class="mono">kt</span> بلا بُعد → <span class="mono">k = 1/t</span> يعني <span class="mono">1/s</span> = <b>hertz</b>.',expEn:'kt is dimensionless ⇒ k = 1/s = Hz'},
+{id:'m7',t:'mcq',q:'Which of the following physical quantities is dimensionless?',qar:'أي كمية من دول بلا أبعاد (dimensionless)?',opts:[{t:'angle',ar:'الزاوية'},{t:'strain',ar:'الانفعال (استطالة/طول)'},{t:'frequency',ar:'التردد'},{t:'all of these',ar:'كلهم'}],c:1,exp:'<b>strain</b> = طول/طول → رقم بلا بُعد. الزاوية كمان بلا بُعد لكن ليها وحدة (درجة/راديان). أما <b>frequency</b> فبُعدها <span class="mono">[T⁻¹]</span> مش صفر — عشان كده (all of these) مش صح.',expEn:'strain = length/length (dimensionless). frequency has [T⁻¹].'},
+{id:'m8',t:'mcq',q:'A physical quantity may be dimensionless but it may have units.',qar:'كمية فيزيائية ممكن تكون بلا أبعاد لكن ليها وحدة. (صح / غلط)',opts:[{t:'True',ar:'صح'},{t:'False',ar:'غلط'}],c:0,exp:'صح — الزاوية <b>angle</b> ليها وحدة (درجة أو راديان) لكن بُعدها صفر. فوجود وحدة مش معناه وجود بُعد.',expEn:'Angle: unit = degree, dimension = none.'},
+{id:'m9',t:'mcq',q:'Nm⁻² is the unit of:',qar:'الوحدة <span class="mono">N·m⁻²</span> هي وحدة إيه؟',opts:[{t:'pressure',ar:'الضغط'},{t:'force',ar:'القوة'},{t:'energy',ar:'الطاقة'},{t:'power',ar:'القدرة'}],c:0,exp:'<span class="mono">N/m² = N·m⁻²</span> وده الضغط، لأن <span class="mono">P = F/A</span>.',expEn:'N/m² = Pa = pressure'}
+]});
+CH.push({
+n:2,num:'٢',short:'المتجهات',ar:'شابتر ٢ · المتجهات',en:'Chapter 2 · Vectors',
+rev:{intro:'الشابتر ده لعبة متجهات: تحليل، جمع، وبعدين ضرب قياسي واتجاهي. أغلب الدرجات في الضرب القياسي وحساب الزاوية.',
+formulas:[
+{f:'|A| = √(Ax²+Ay²+Az²)',d:'مقدار المتجه'},
+{f:'A·B = AB cosθ',d:'الضرب القياسي — ناتجه رقم'},
+{f:'A·B = AxBx+AyBy+AzBz',d:'الضرب القياسي بالمكونات'},
+{f:'|A×B| = AB sinθ',d:'الضرب الاتجاهي — ناتجه متجه'},
+{f:'θ = tan⁻¹(Ay/Ax)',d:'اتجاه المتجه'},
+{f:'x = r cosθ , y = r sinθ',d:'من القطبي للكارتيزي'}],
+laws:['<b>Scalar</b> = مقدار بس (كتلة، زمن، مسافة، طاقة، مساحة). <b>Vector</b> = مقدار + اتجاه (إزاحة، سرعة، قوة).',
+'الجمع بالمكونات: اجمع الـ x مع الـ x والـ y مع الـ y والـ z مع الـ z، وبعدين طلّع المقدار والزاوية.',
+'الضرب القياسي صفر معناها متعامدين · الضرب الاتجاهي صفر معناها متوازيين · وعكس الترتيب بيقلب الإشارة.'],
+tips:['حوّل أي متجه لصورة <span class="mono">î ĵ k</span> الأول — الحساب كله يبقى جمع وطرح عادي.',
+'لو طلب الزاوية: احسب المقدارين والضرب القياسي، وبعدين <span class="mono">cosθ = A·B / (|A||B|)</span>.',
+'في الـ cross استخدم <span class="mono">î×ĵ = k</span> و <span class="mono">ĵ×k = î</span> و <span class="mono">k×î = ĵ</span>، وأي متجه × نفسه = صفر.',
+'الزاوية السالبة معناها تحت المحور x — ده اتجاه مش خطأ.'],
+ex:'<code>A·B = (2)(6)+(2)(−3) = 6 → cosθ = 6/(2.83×6.71) = 0.316 → θ ≈ 71.6°</code>'},
+items:[
+{id:'m1',t:'mcq',tag:'2.9',q:'The magnitudes of two vectors A and B are 12 and 8 units. Which pair gives the largest and smallest possible magnitude of the resultant?',qar:'مقدار متجهين 12 و 8. أنهي زوج يمثّل أكبر وأصغر قيمة ممكنة للمحصلة؟',opts:[{t:'14.4 units, 4 units',ar:''},{t:'12 units, 8 units',ar:''},{t:'20 units, 4 units',ar:''},{t:'none of these',ar:'ولا واحد'}],c:2,exp:'أكبر محصلة = جمع (متوازيين نفس الاتجاه) = <span class="mono">12+8 = 20</span>. أصغر محصلة = طرح (متعاكسين) = <span class="mono">12−8 = 4</span>.',expEn:'max = A+B = 20, min = A−B = 4'},
+{id:'m2',t:'mcq',tag:'2.9',q:'If vector B is added to vector A, which choice must be true for the resultant to be zero?',qar:'لو جمعنا B على A وكانت المحصلة صفر، أنهي شرط لازم يتحقق؟',opts:[{t:'A and B are equal, parallel, same direction',ar:'متساويين ومتوازيين ونفس الاتجاه'},{t:'A and B are equal, parallel, opposite directions',ar:'متساويين ومتوازيين ومتعاكسين'},{t:'A and B have the same magnitude',ar:'نفس المقدار بس'},{t:'A and B are perpendicular',ar:'متعامدين'}],c:1,exp:'عشان <span class="mono">A+B=0</span> لازم <span class="mono">B = −A</span>: نفس المقدار، نفس الخط، اتجاه معاكس.',expEn:'B = −A: same magnitude, opposite direction'},
+{id:'p1',t:'prob',tag:'Example 1',q:'A = (2.0 î + 2.0 ĵ) m and B = (2.0 î − 4.0 ĵ) m. Find the vector sum, its magnitude and its direction.',qar:'متجهين A و B في مستوى xy. هات المحصلة ومقدارها واتجاهها.',
+sol:['<span class="mono">C = A + B = (2+2)î + (2−4)ĵ = 4.0î − 2.0ĵ</span>',
+'يعني <span class="mono">Cx = 4.0 m</span> و <span class="mono">Cy = −2.0 m</span>.',
+'المقدار: <span class="mono">|C| = √(4² + (−2)²) = √20 = 4.47 m</span>',
+'الاتجاه: <span class="mono">θ = tan⁻¹(−2/4) = −26.6°</span> (تحت المحور x).'],fin:'C = 4î − 2ĵ · |C| ≈ 4.5 m · θ ≈ −27°'},
+{id:'p2',t:'prob',tag:'Example 2',q:'A has Ax = 3, Ay = 4 and B has Bx = 2, By = −5. Find the resultant magnitude and direction.',qar:'A مكوناتها (3, 4) و B مكوناتها (2, −5). هات مقدار المحصلة واتجاهها.',
+sol:['<span class="mono">Rx = 3+2 = 5</span> و <span class="mono">Ry = 4+(−5) = −1</span>',
+'<span class="mono">|R| = √(25+1) = √26 ≈ 5.1</span>',
+'<span class="mono">θ = tan⁻¹(−1/5) ≈ −11.3°</span>'],fin:'R = 5î − ĵ · |R| ≈ 5.1 · θ ≈ −11.3°'},
+{id:'p3',t:'prob',tag:'Example 3',q:'Three displacements: d₁ = (15î + 60ĵ + 12k) cm, d₂ = (23î − 14ĵ − 5k) cm, d₃ = (−13î − 15ĵ) cm. Find the resultant components and its magnitude.',qar:'ثلاث إزاحات متتالية. هات مكونات الإزاحة المحصلة ومقدارها.',
+sol:['<span class="mono">Rx = 15+23−13 = 25 cm</span> · <span class="mono">Ry = 60−14−15 = 31 cm</span> · <span class="mono">Rz = 12−5+0 = 7 cm</span>',
+'<span class="mono">|R| = √(25²+31²+7²) = √(625+961+49) = √1635 ≈ 40 cm</span>'],fin:'R = 25î + 31ĵ + 7k cm · |R| ≈ 40 cm'},
+{id:'p4',t:'prob',tag:'Example 4',q:'A = 4.0î − 3.0ĵ and B = −2.0î + 7.0ĵ. Find A+B, A−B, |A+B|, |A−B| and the directions.',qar:'هات A+B و A−B ومقدار كل واحد واتجاهه.',
+sol:['<span class="mono">A+B = (4−2)î + (−3+7)ĵ = 2î + 4ĵ</span> → <span class="mono">|A+B| = √(4+16) = √20 ≈ 4.47</span> → <span class="mono">θ₁ = tan⁻¹(4/2) = 63.4°</span>',
+'<span class="mono">−B = 2î − 7ĵ</span> فنجمعها مع A: <span class="mono">A−B = (4+2)î + (−3−7)ĵ = 6î − 10ĵ</span>',
+'<span class="mono">|A−B| = √(36+100) = √136 ≈ 11.66</span> → <span class="mono">θ₂ = tan⁻¹(−10/6) ≈ −59°</span>'],fin:'A+B = 2î+4ĵ (4.47 @ 63°) · A−B = 6î−10ĵ (11.66 @ −59°)'},
+{id:'p5',t:'prob',tag:'Dot Example 1',q:'Show that A·B = B·A for A = î − 2ĵ + 3k and B = 2î + 3ĵ − 2k.',qar:'اثبت إن الضرب القياسي تبادلي باستخدام المتجهين دول.',
+sol:['<span class="mono">A·B = (1)(2) + (−2)(3) + (3)(−2) = 2 − 6 − 6 = −10</span>',
+'<span class="mono">B·A = (2)(1) + (3)(−2) + (−2)(3) = 2 − 6 − 6 = −10</span>',
+'الناتجين متساويين → <span class="mono">A·B = B·A</span> ✓'],fin:'A·B = B·A = −10'},
+{id:'p6',t:'prob',tag:'Dot Example 2',q:'For the same vectors, find 2A·B.',qar:'لنفس المتجهين، هات 2A·B.',
+sol:['<span class="mono">2A = 2î − 4ĵ + 6k</span>',
+'<span class="mono">2A·B = (2)(2) + (−4)(3) + (6)(−2) = 4 − 12 − 12 = −20</span>'],fin:'2A·B = −20'},
+{id:'p7',t:'prob',tag:'Dot Example 3',q:'A = 2x̂ + 2ŷ and B = 6x̂ − 3ŷ. What is the angle between them?',qar:'هات الزاوية بين المتجهين.',
+sol:['<span class="mono">A·B = (2)(6) + (2)(−3) = 12 − 6 = 6</span>',
+'<span class="mono">|A| = √(4+4) = √8 ≈ 2.83</span> · <span class="mono">|B| = √(36+9) = √45 ≈ 6.71</span>',
+'<span class="mono">cosθ = 6/(2.83×6.71) = 0.316</span> → <span class="mono">θ ≈ 71.6°</span>'],fin:'θ ≈ 71° 36′'},
+{id:'p8',t:'prob',tag:'Dot Example 4',q:'F = 10î + 4ĵ (N) acts on a body that displaces d = 5î + 2ĵ (m). Find the work done.',qar:'قوة F أثرت على جسم فتحرك إزاحة d. هات الشغل.',
+sol:['الشغل = الضرب القياسي: <span class="mono">W = F·d = Fx·dx + Fy·dy</span>',
+'<span class="mono">W = (10)(5) + (4)(2) = 50 + 8 = 58 J</span>'],fin:'W = 58 J'},
+{id:'p9',t:'prob',tag:'Cross Example 5',q:'A = 2î + 3ĵ and B = −î + 2ĵ. Find A×B and verify A×B = −B×A.',qar:'هات حاصل الضرب الاتجاهي وتأكد إن عكس الترتيب يعكس الإشارة.',
+sol:['<span class="mono">A×B = (2î+3ĵ)×(−î+2ĵ) = 0 + 4k + 3k + 0 = 7k</span>',
+'<span class="mono">B×A = (−î+2ĵ)×(2î+3ĵ) = 0 − 3k − 4k + 0 = −7k</span>',
+'<span class="mono">A×B = −(B×A)</span> ✓'],fin:'A×B = 7k · B×A = −7k'},
+{id:'p10',t:'prob',tag:'Cross Example 6',q:'C = A×B where A = 3î − 4ĵ and B = −2î + 3k. Find C.',qar:'هات حاصل الضرب الاتجاهي C.',
+sol:['<span class="mono">(3î)×(−2î) = 0</span> · <span class="mono">(3î)×(3k) = 9(î×k) = −9ĵ</span>',
+'<span class="mono">(−4ĵ)×(−2î) = 8(ĵ×î) = −8k</span> · <span class="mono">(−4ĵ)×(3k) = −12(ĵ×k) = −12î</span>',
+'نجمع: <span class="mono">C = −12î − 9ĵ − 8k</span>'],fin:'C = −12î − 9ĵ − 8k'},
+{id:'p11',t:'prob',tag:'مسألة من الشرح',q:'Find the sum of A = 2î + 3ĵ and B = 5î − 4ĵ, and the angle the resultant makes with the positive x-axis.',qar:'هات المحصلة والزاوية اللي تعملها مع المحور x الموجب.',
+sol:['<span class="mono">R = (2+5)î + (3−4)ĵ = 7î − ĵ</span>',
+'<span class="mono">|R| = √(49+1) = √50 ≈ 7.07</span>',
+'<span class="mono">θ = tan⁻¹(−1/7) ≈ −8.1°</span>'],fin:'R = 7î − ĵ · |R| ≈ 7.07 · θ ≈ −8°'},
+{id:'p12',t:'prob',tag:'مسألة ١ ص ٢٧',q:'Δr₁ = 1.5î + 3ĵ − 1.2k cm, Δr₂ = 2.3î − 1.4ĵ − 3.6k cm, Δr₃ = −1.3î + 1.5ĵ cm. Find the resultant components and magnitude.',qar:'هات مكونات الإزاحة المحصلة ومقدارها.',
+sol:['<span class="mono">Rx = 1.5+2.3−1.3 = 2.5 cm</span>',
+'<span class="mono">Ry = 3−1.4+1.5 = 3.1 cm</span>',
+'<span class="mono">Rz = −1.2−3.6+0 = −4.8 cm</span>',
+'<span class="mono">|R| = √(6.25+9.61+23.04) = √38.9 ≈ 6.24 cm</span>'],fin:'R = 2.5î + 3.1ĵ − 4.8k cm · |R| ≈ 6.24 cm'},
+{id:'p13',t:'prob',tag:'مسألة ٤ ص ٢٧',q:'A = 3î − 2ĵ and B = −î − 4ĵ. Calculate A+B, A−B, |A+B|, |A−B| and the directions.',qar:'هات الجمع والطرح والمقدارين والاتجاهين.',
+sol:['<span class="mono">A+B = 2î − 6ĵ</span> → <span class="mono">|A+B| = √(4+36) = √40 ≈ 6.32</span> → <span class="mono">θ = tan⁻¹(−6/2) = −71.6°</span>',
+'<span class="mono">A−B = (3+1)î + (−2+4)ĵ = 4î + 2ĵ</span> → <span class="mono">|A−B| = √20 ≈ 4.47</span> → <span class="mono">θ = tan⁻¹(2/4) = 26.6°</span>'],fin:'A+B = 2î−6ĵ (6.32 @ −72°) · A−B = 4î+2ĵ (4.47 @ 27°)'},
+{id:'p14',t:'prob',tag:'Problem ص ٢٨',q:'The polar coordinates of a point are r = 5.5 m and θ = 240°. What are the Cartesian coordinates?',qar:'إحداثيات قطبية r = 5.5 و θ = 240°. هات الإحداثيات الكارتيزية.',
+sol:['<span class="mono">x = r cosθ = 5.5 × cos240° = 5.5 × (−0.5) = −2.75 m</span>',
+'<span class="mono">y = r sinθ = 5.5 × sin240° = 5.5 × (−0.866) = −4.76 m</span>'],fin:'(x, y) = (−2.75, −4.76) m'},
+{id:'m3',t:'mcq',q:'Which of the following quantities are scalars in physics?',qar:'أنهي الكميات دي سكالر (مقدار بس)؟',opts:[{t:'Momentum',ar:'كمية الحركة'},{t:'Displacement',ar:'الإزاحة'},{t:'Area',ar:'المساحة'},{t:'Average velocity',ar:'متوسط السرعة المتجهة'}],c:2,exp:'المساحة مقدار بس → سكالر. أما Momentum و Displacement و velocity فكلهم متجهات (لهم اتجاه).',expEn:'Area is a scalar.'},
+{id:'m4',t:'mcq',q:'The position vector of the point (1, 2, 0) is:',qar:'متجه الموقع للنقطة (1, 2, 0) هو:',opts:[{t:'î + ĵ + k',ar:''},{t:'î + 2ĵ + k',ar:''},{t:'î + 2ĵ',ar:''},{t:'2ĵ + k',ar:''}],c:2,exp:'الإحداثي z = 0 فمفيش k → <span class="mono">î + 2ĵ</span>.',expEn:'z=0 ⇒ î+2ĵ'},
+{id:'m5',t:'mcq',q:'The magnitude of the vector 6î + 2ĵ + 3k is:',qar:'مقدار المتجه <span class="mono">6î+2ĵ+3k</span> يساوي:',opts:[{t:'5',ar:''},{t:'1',ar:''},{t:'7',ar:''},{t:'12',ar:''}],c:2,exp:'<span class="mono">√(36+4+9) = √49 = 7</span>.',expEn:'√(36+4+9)=7'},
+{id:'m6',t:'mcq',q:'What is the magnitude of the vector −3î + 5ĵ?',qar:'مقدار المتجه <span class="mono">−3î+5ĵ</span>:',opts:[{t:'√34',ar:''},{t:'√32',ar:''},{t:'√8',ar:''},{t:'√16',ar:''}],c:0,exp:'<span class="mono">√((−3)²+5²) = √(9+25) = √34</span>. الإشارة السالبة بتتشال لأنها اتجاه مش مقدار.',expEn:'√(9+25)=√34'},
+{id:'m7',t:'mcq',q:'What is the magnitude of v = (1/√3)î + (1/√3)ĵ + (1/√3)k?',qar:'مقدار المتجه ده كام؟',opts:[{t:'0',ar:''},{t:'1',ar:''},{t:'2',ar:''},{t:'3',ar:''}],c:1,exp:'<span class="mono">√(3 × 1/3) = √1 = 1</span> — ده متجه وحدة (unit vector).',expEn:'√(1/3+1/3+1/3)=1'},
+{id:'m8',t:'mcq',q:'Can two different vectors have the same magnitude?',qar:'ممكن متجهين مختلفين يكون لهم نفس المقدار؟',opts:[{t:'Yes',ar:'أيوه'},{t:'No',ar:'لا'},{t:'Cannot be determined',ar:'مش ممكن نحدد'},{t:'None of the above',ar:'ولا حاجة'}],c:0,exp:'أيوه — المقدار هو الطول بس. متجهين ليهم نفس الطول واتجاهات مختلفة يبقوا مختلفين ومقدارهم واحد.',expEn:'Yes: same length, different direction.'},
+{id:'m9',t:'mcq',q:'What is the value of x and y if 2î + 3ĵ = xî + yĵ?',qar:'لو المتجهين متساويين، قيم x و y كام؟',opts:[{t:'4, 9',ar:''},{t:'3, 2',ar:''},{t:'2, 3',ar:''},{t:'0, 0',ar:''}],c:2,exp:'المتجهين متساويين → المكونات متساوية واحدة واحدة: <span class="mono">x = 2</span> و <span class="mono">y = 3</span>.',expEn:'x=2, y=3'},
+{id:'m10',t:'mcq',q:'The scalar product of (5î + ĵ − 3k) and (3î − 4ĵ + 7k) is:',qar:'الضرب القياسي للمتجهين:',opts:[{t:'15',ar:''},{t:'−15',ar:''},{t:'10',ar:''},{t:'−10',ar:''}],c:3,exp:'<span class="mono">(5)(3)+(1)(−4)+(−3)(7) = 15−4−21 = −10</span>.',expEn:'15−4−21 = −10'},
+{id:'m11',t:'mcq',q:'The scalar product of two perpendicular vectors is:',qar:'الضرب القياسي لمتجهين متعامدين يساوي:',opts:[{t:'0',ar:''},{t:'1',ar:''},{t:'0.45',ar:''},{t:'none of them',ar:'ولا واحد'}],c:0,exp:'<span class="mono">A·B = AB cos90° = 0</span> لأن <span class="mono">cos90 = 0</span>.',expEn:'cos90°=0'},
+{id:'m12',t:'mcq',q:'If the angle between two vectors is greater than 90° and smaller than 270°, the dot product is:',qar:'لو الزاوية بين متجهين أكبر من 90° وأصغر من 270°، الضرب القياسي يكون:',opts:[{t:'Positive',ar:'موجب'},{t:'Negative',ar:'سالب'},{t:'Zero',ar:'صفر'},{t:'Positive under 180°, negative above',ar:'موجب تحت 180 وسالب فوقها'}],c:1,exp:'في المدى (90° → 270°) الـ <span class="mono">cos</span> سالب دايمًا (ما عدا 180° اللي هو −1) → الضرب القياسي سالب.',expEn:'cos θ < 0 for 90°<θ<270°'},
+{id:'m13',t:'mcq',q:'If the dot product of two unit vectors is zero, they are:',qar:'لو الضرب القياسي لمتجهي وحدة = صفر، يبقوا:',opts:[{t:'Parallel',ar:'متوازيين'},{t:'Perpendicular',ar:'متعامدين'},{t:'Pointing the same way',ar:'نفس الاتجاه'},{t:'None of them',ar:'ولا واحد'}],c:1,exp:'حاصل الضرب صفر ومفيش متجه صفر → <span class="mono">cosθ = 0</span> → <span class="mono">θ = 90°</span> يعني متعامدين.',expEn:'θ = 90°'},
+{id:'m14',t:'mcq',q:'The scalar product of A = (0, 5, −2) and B = (3, 1, −2) is:',qar:'الضرب القياسي للمتجهين:',opts:[{t:'9',ar:''},{t:'−9',ar:''},{t:'7',ar:''},{t:'0',ar:''}],c:0,exp:'<span class="mono">(0)(3)+(5)(1)+(−2)(−2) = 0+5+4 = 9</span>.',expEn:'0+5+4 = 9'},
+{id:'m15',t:'mcq',q:'The components of a vector are Ax = 5.3 and Ay = 2.9. What is its magnitude?',qar:'مكونات متجه Ax = 5.3 و Ay = 2.9. المقدار كام؟',opts:[{t:'3',ar:''},{t:'6',ar:''},{t:'4',ar:''},{t:'5',ar:''}],c:1,exp:'<span class="mono">√(5.3² + 2.9²) = √(28.09+8.41) = √36.5 ≈ 6.04</span> → أقرب إجابة 6.',expEn:'√36.5 ≈ 6'},
+{id:'e1',t:'essay',q:'What are vector quantities in physics?',qar:'إيه هي الكميات المتجهة في الفيزياء؟',sol:['الكمية المتجهة هي اللي بتحتاج <b>مقدار (magnitude)</b> و<b>اتجاه (direction)</b> عشان تتوصف كاملة.',
+'أمثلة: الإزاحة، السرعة، العجلة، القوة، كمية الحركة، الوزن، المجال الكهربي.',
+'تُمثَّل بسهم طوله = المقدار واتجاه السهم = الاتجاه، وبنكتبها <span class="mono">A</span> أو <span class="mono">A→</span> أو bold.'],fin:'Vector = magnitude + direction (displacement, velocity, force…)'}
+]});
+CH.push({
+n:3,num:'٣',short:'الحركة (Kinematics)',ar:'شابتر ٣ · علم الحركة',en:'Chapter 3 · Kinematics: The Study of Motion',
+rev:{intro:'الشابتر ده معادلات حركة. لو عرفت تختار المعادلة الصح من المعطيات، المسألة بتحل لوحدها.',
+formulas:[
+{f:'v = v₀ + at',d:'السرعة بعد زمن t'},
+{f:'Δx = v₀t + ½at²',d:'الإزاحة بعد زمن t'},
+{f:'v² = v₀² + 2aΔx',d:'لما الزمن مش موجود'},
+{f:'v = Δx / Δt',d:'متوسط السرعة'},
+{f:'vx = v₀cosθ , vy = v₀sinθ − gt',d:'مكونات المقذوف'},
+{f:'t = 2v₀sinθ / g',d:'زمن الطيران (نفس المستوى)'}],
+laws:['السرعة الثابتة معناها <span class="mono">a = 0</span>، والعجلة معناها السرعة بتتغير في المقدار أو الاتجاه.',
+'في السقوط الحر العجلة <span class="mono">−g</span> دايمًا لتحت، والسرعة صفر عند أعلى نقطة لكن العجلة مش صفر.',
+'في المقذوف: الأفقي سرعة ثابتة، والرأسي بيتعامل معاملة السقوط الحر.'],
+tips:['أول خطوة دايمًا: حوّل من km/h لـ m/s بـ <span class="mono">×5/18</span>.',
+'اكتب المعطيات (v₀, v, a, t, Δx) وشوف الناقص — المعادلة اللي فيها الناقص والمطلوب هي الصح.',
+'«يتوقف» معناها <span class="mono">v = 0</span> · «من السكون» معناها <span class="mono">v₀ = 0</span> · «تباطؤ» معناها a سالبة.',
+'لأقصى ارتفاع في المقذوف خد نص زمن الطيران، أو استخدم <span class="mono">vy = 0</span> عند القمة.'],
+ex:'<code>72 km/h = 72 × 5/18 = 20 m/s</code>'},
+items:[
+{id:'p1',t:'prob',tag:'Example 1',q:'An object moves in a straight line at 5 m/s for 4 min, then at 4 m/s for 3 min. (a) final displacement (b) average velocity over the 7 min.',qar:'جسم بيتحرك بسرعة 5 م/ث لمدة 4 دقايق، وبعدين 4 م/ث لمدة 3 دقايق. هات الإزاحة الكلية ومتوسط السرعة.',
+sol:['الجزء الأول: <span class="mono">Δx₁ = v₁t₁ = 5 × (4×60) = 1200 m</span>',
+'الجزء التاني: <span class="mono">Δx₂ = 4 × (3×60) = 720 m</span>',
+'الإزاحة الكلية: <span class="mono">Δx = 1200 + 720 = 1920 m</span>',
+'متوسط السرعة: <span class="mono">v = 1920 / (7×60) = 4.57 m/s</span>'],fin:'Δx = 1920 m · v ≈ 4.57 m/s'},
+{id:'p2',t:'prob',tag:'Example 2',q:'A particle moves along x with x = 3t² (m). Find the velocity at any time.',qar:'موقع الجسيم <span class="mono">x = 3t²</span>. هات السرعة عند أي لحظة.',
+sol:['<span class="mono">x = 3t²</span>، وبعد فترة <span class="mono">Δt</span>: <span class="mono">xf = 3(t+Δt)² = 3t² + 6tΔt + 3(Δt)²</span>',
+'<span class="mono">Δx = 6tΔt + 3(Δt)²</span> → <span class="mono">v = Δx/Δt = 6t + 3Δt</span>',
+'لما <span class="mono">Δt → 0</span>: <span class="mono">v = 6t</span> (يعني <span class="mono">v = dx/dt</span>).'],fin:'v = 6t m/s'},
+{id:'p3',t:'prob',tag:'مثال من الشرح',q:'The velocity of a particle is v = 40 − 5t². (a) average acceleration from t = 0 to t = 2 s (b) the acceleration at t = 2 s.',qar:'السرعة <span class="mono">v = 40 − 5t²</span>. هات متوسط العجلة من 0 لـ 2 ثانية، والعجلة عند t = 2 ثانية (الكتاب سابها للطالب).',
+sol:['<span class="mono">v(0) = 40 m/s</span> · <span class="mono">v(2) = 40 − 5(4) = 20 m/s</span>',
+'(a) <span class="mono">a = (20−40)/(2−0) = −10 m/s²</span>',
+'(b) العجلة اللحظية = مشتقة السرعة: <span class="mono">a = dv/dt = −10t</span> → عند <span class="mono">t=2</span>: <span class="mono">a = −20 m/s²</span>'],fin:'(a) −10 m/s² · (b) −20 m/s²'},
+{id:'m1',t:'mcq',tag:'مثال MCQ',q:'Objects A and B both start at rest and accelerate at the same rate, but B accelerates for twice the time of A. The distance traveled by B compared to A is:',qar:'جسمين بدأوا من السكون بنفس العجلة، لكن B استمر ضعف الزمن. المسافة اللي قطعها B بالنسبة لـ A؟',opts:[{t:'the same distance',ar:'نفس المسافة'},{t:'twice as far',ar:'ضعف المسافة'},{t:'three times as far',ar:'٣ أضعاف'},{t:'four times as far',ar:'٤ أضعاف'}],c:3,exp:'<span class="mono">Δx = ½at²</span> → المسافة بتتناسب مع <b>مربع</b> الزمن. الزمن بقى 2t → المسافة <span class="mono">×4</span>.',expEn:'Δx ∝ t² ⇒ (2t)² = 4×'},
+{id:'p4',t:'prob',tag:'مثال من الشرح',q:'A jet lands at 100 m/s and can decelerate at −5.0 m/s². (a) minimum time to stop (b) can it land on a 0.80 km runway?',qar:'طيّارة بتهبط بسرعة 100 م/ث وبتقدر تبطّئ بـ −5 م/ث². هات أقل زمن للوقوف، وهل تكفي مدرج 0.80 كم؟',
+sol:['(a) <span class="mono">v = v₀ + at → 0 = 100 − 5t → t = 20 s</span>',
+'(b) المسافة: <span class="mono">x = v₀t + ½at² = (100)(20) + ½(−5)(400) = 2000 − 1000 = 1000 m</span>',
+'محتاجة 1000 m = 1.0 km، والمدرج 800 m بس → مش كفاية.'],fin:'t = 20 s · تحتاج 1.0 km ⇒ 0.8 km لا تكفي'},
+{id:'p5',t:'prob',tag:'Q.1',q:'A car acquires a velocity of 72 km/h in 10 s starting from rest. Find (a) acceleration (b) average velocity (c) distance traveled.',qar:'عربية من السكون وصلت 72 كم/س في 10 ثواني. هات العجلة، متوسط السرعة، والمسافة.',
+sol:['<span class="mono">72 km/h = 72 × 5/18 = 20 m/s</span> · <span class="mono">v₀ = 0</span>',
+'(a) <span class="mono">a = (20−0)/10 = 2 m/s²</span>',
+'(c) <span class="mono">d = v₀t + ½at² = 0 + ½(2)(100) = 100 m</span>',
+'(b) <span class="mono">v̄ = 100/10 = 10 m/s</span> (أو <span class="mono">(0+20)/2</span>)'],fin:'a = 2 m/s² · v̄ = 10 m/s · d = 100 m'},
+{id:'p6',t:'prob',tag:'Q.2',q:'A body accelerates at a constant 10 m/s² from rest. How far does it go in 2 s?',qar:'جسم بيتعجل 10 م/ث² من السكون. المسافة في ثانيتين؟',
+sol:['<span class="mono">d = ½at² = ½(10)(2²) = ½(10)(4) = 20 m</span>'],fin:'d = 20 m'},
+{id:'p7',t:'prob',tag:'Q.3',q:'The minute hand of a clock is 5 cm long. Calculate its speed.',qar:'عقرب الدقايق طوله 5 سم. هات سرعته.',
+sol:['المحيط: <span class="mono">2πr = 2π(0.05) = 0.314 m</span>',
+'الزمن = دقيقة = 60 s … والكتاب استخدم <span class="mono">60×60</span>',
+'<span class="mono">v = d/t = 0.314/60 = 5.2×10⁻³ m/s</span> (وحساب الكتاب <span class="mono">0.00872 m/s</span> لو استخدم 31.4 cm على 3600)'],fin:'v ≈ 5.2×10⁻³ m/s (عقرب الدقايق بيلف الدورة في 60 ثانية)'},
+{id:'p8',t:'prob',tag:'Q.4',q:'An object accelerates at 8 m/s² from rest. Find the distance traveled in 1 s.',qar:'جسم بيتعجل 8 م/ث² من السكون. المسافة في ثانية واحدة؟',
+sol:['<span class="mono">d = ½at² = ½(8)(1) = 4 m</span>'],fin:'d = 4 m'},
+{id:'p9',t:'prob',tag:'Q.5',q:'A moving train stops in 20 s with a retardation of 2 m/s². Find its initial velocity.',qar:'قطر بيتوقف في 20 ثانية بتباطؤ 2 م/ث². السرعة الابتدائية؟',
+sol:['<span class="mono">v = v₀ + at → 0 = v₀ + (−2)(20)</span>',
+'<span class="mono">v₀ = 40 m/s</span>'],fin:'v₀ = 40 m/s (= 144 km/h)'},
+{id:'p10',t:'prob',tag:'Q.6',q:'A scooter acquires 36 km/h in 10 s from rest. Find its acceleration.',qar:'سكوتر وصل 36 كم/س في 10 ثواني من السكون. العجلة؟',
+sol:['<span class="mono">36 km/h = 36 × 5/18 = 10 m/s</span>',
+'<span class="mono">a = (10−0)/10 = 1 m/s²</span>'],fin:'a = 1 m/s²'},
+{id:'p11',t:'prob',tag:'Q.7',q:'A racing car has a uniform acceleration of 4 m/s². What distance does it cover in 10 s after starting?',qar:'عربية سباق بتتعجل 4 م/ث². المسافة في 10 ثواني من البداية؟',
+sol:['<span class="mono">d = ½at² = ½(4)(100) = 200 m</span>'],fin:'d = 200 m'},
+{id:'p12',t:'prob',tag:'Q.8',q:'A car accelerates from 18 km/h to 36 km/h in 5 s. Find (i) acceleration (ii) distance covered.',qar:'عربية من 18 لـ 36 كم/س في 5 ثواني. هات العجلة والمسافة.',
+sol:['<span class="mono">18 km/h = 5 m/s</span> · <span class="mono">36 km/h = 10 m/s</span>',
+'(i) <span class="mono">a = (10−5)/5 = 1 m/s²</span>',
+'(ii) <span class="mono">d = v₀t + ½at² = (5)(5) + ½(1)(25) = 25 + 12.5 = 37.5 m</span>'],fin:'a = 1 m/s² · d = 37.5 m'},
+{id:'p13',t:'prob',tag:'Q.9',q:'A body slides at 0.5 m/s and friction reduces its velocity at 0.05 m/s². How long until it stops?',qar:'جسم بيتزحلق بسرعة 0.5 م/ث والاحتكاك بيقللها 0.05 م/ث². هيقف بعد قد إيه؟',
+sol:['<span class="mono">v = v₀ + at → 0 = 0.5 + (−0.05)t</span>',
+'<span class="mono">t = 0.5/0.05 = 10 s</span>'],fin:'t = 10 s'},
+{id:'p14',t:'prob',tag:'Q.10',q:'A ship moves at 56 km/h. One second later it moves at 58 km/h. Find its acceleration.',qar:'سفينة بسرعة 56 كم/س، وبعد ثانية بقت 58 كم/س. العجلة؟',
+sol:['<span class="mono">Δv = (58−56) × 5/18 = 2 × 5/18 = 0.555 m/s</span>',
+'<span class="mono">a = Δv/Δt = 0.555/1 = 0.555 m/s²</span>'],fin:'a ≈ 0.555 m/s²'},
+{id:'p15',t:'prob',tag:'Q.11',q:'A car increases its speed from 20 km/h to 50 km/h in 10 s. What is its acceleration?',qar:'عربية من 20 لـ 50 كم/س في 10 ثواني. العجلة؟ (الكتاب سايبها بدون حل)',
+sol:['<span class="mono">20 km/h = 5.56 m/s</span> · <span class="mono">50 km/h = 13.89 m/s</span>',
+'<span class="mono">a = (13.89 − 5.56)/10 = 8.33/10 = 0.833 m/s²</span>'],fin:'a ≈ 0.83 m/s²'},
+{id:'p16',t:'prob',tag:'Q.12',q:'A train starts from rest with a = 0.2 m/s² for 5 minutes. Find the speed acquired and the distance traveled.',qar:'قطر من السكون بعجلة 0.2 م/ث² لمدة 5 دقايق. هات السرعة والمسافة.',
+sol:['<span class="mono">t = 5×60 = 300 s</span>',
+'<span class="mono">v = v₀ + at = 0 + (0.2)(300) = 60 m/s</span>',
+'<span class="mono">d = ½at² = ½(0.2)(300²) = 9000 m</span>'],fin:'v = 60 m/s · d = 9000 m = 9 km'},
+{id:'p17',t:'prob',tag:'Q.13',q:'A bus moving at 54 km/h stops in 8 s after braking. Find the acceleration and the distance traveled before stopping.',qar:'أتوبيس بسرعة 54 كم/س وقف في 8 ثواني بالفرامل. هات العجلة والمسافة (الكتاب سايبها بدون حل).',
+sol:['<span class="mono">54 km/h = 54 × 5/18 = 15 m/s</span>',
+'<span class="mono">a = (0−15)/8 = −1.875 m/s²</span>',
+'<span class="mono">d = (v₀+v)/2 × t = (15/2)(8) = 60 m</span>'],fin:'a = −1.875 m/s² · d = 60 m'},
+{id:'p18',t:'prob',tag:'Q.14',q:'A train from rest attains 72 km/h in 5 minutes with uniform acceleration. Find (i) the acceleration (ii) the distance.',qar:'قطر من السكون وصل 72 كم/س في 5 دقايق بعجلة منتظمة. هات العجلة والمسافة (الكتاب سايبها بدون حل).',
+sol:['<span class="mono">72 km/h = 20 m/s</span> · <span class="mono">t = 300 s</span>',
+'(i) <span class="mono">a = 20/300 = 0.0667 m/s²</span>',
+'(ii) <span class="mono">d = (v₀+v)/2 × t = (20/2)(300) = 3000 m</span>'],fin:'a ≈ 0.067 m/s² · d = 3000 m = 3 km'},
+{id:'m2',t:'mcq',tag:'Quiz 1',q:'A ball is thrown upward. While it is in free fall, its acceleration:',qar:'كرة مرفوعة لفوق. وهي في الهوا، عجلتها:',opts:[{t:'increases',ar:'بتزيد'},{t:'decreases',ar:'بتقل'},{t:'increases then decreases',ar:'تزيد وبعدين تقل'},{t:'decreases then increases',ar:'تقل وبعدين تزيد'},{t:'remains constant',ar:'ثابتة'}],c:4,exp:'العجلة دايمًا <span class="mono">g = 9.8 m/s²</span> لتحت، ثابتة طول ما الكرة في الهوا (طالعة أو نازلة). اللي بيتغير هو السرعة مش العجلة.',expEn:'a = −g always'},
+{id:'m3',t:'mcq',tag:'Quiz 2',q:'After a ball is thrown upward and is in the air, its speed:',qar:'بعد ما الكرة تترمي لفوق وهي في الهوا، سرعتها:',opts:[{t:'increases',ar:'بتزيد'},{t:'decreases',ar:'بتقل'},{t:'increases and then decreases',ar:'تقل وبعدين تزيد'},{t:'decreases and then increases',ar:'تزيد وبعدين تقل'},{t:'remains the same',ar:'ثابتة'}],c:2,exp:'وهي طالعة السرعة بتقل (لحد ما تبقى صفر عند أعلى نقطة)، وبعدين وهي نازلة بتزيد تاني. عشان كده: بتقل الأول وبعدين تزيد.',expEn:'Speed ↓ on the way up, ↑ on the way down'},
+{id:'p19',t:'prob',tag:'Example 1',q:'Drop a ball from rest. How far does it fall in 3 s?',qar:'كرة سقطت من السكون. هتقطع مسافة قد إيه في 3 ثواني؟',
+sol:['<span class="mono">Δy = −½gt² = −½(9.8)(3²) = −44.1 m</span>',
+'الإشارة سالبة معناها لتحت.'],fin:'≈ 44.1 m لتحت'},
+{id:'p20',t:'prob',tag:'Example 2',q:'What is its speed after 3 s of free fall?',qar:'سرعتها بعد 3 ثواني سقوط حر؟',
+sol:['<span class="mono">v = −gt = −(9.8)(3) = −29.4 m/s</span>'],fin:'≈ 29.4 m/s لتحت'},
+{id:'p21',t:'prob',tag:'Bomb مثال',q:'A plane flies horizontally at 100 m/s at 500 m height and drops a bomb. (a) time in air (b) horizontal distance.',qar:'طيّارة بسرعة أفقية 100 م/ث على ارتفاع 500 م وألقت قنبلة. هات زمن السقوط والمسافة الأفقية.',
+sol:['الرأسي (من السكون رأسيًا): <span class="mono">500 = ½(9.8)t² → t² = 102.04 → t ≈ 10.1 s</span>',
+'الأفقي (سرعة ثابتة): <span class="mono">x = vx·t = 100 × 10.1 = 1010 m</span>'],fin:'t ≈ 10.1 s · x ≈ 1010 m'},
+{id:'p22',t:'prob',tag:'Football مثال',q:'A football is kicked at 20.0 m/s at 53°. (a) time in air (b) range (c) maximum height.',qar:'كورة اتضربت بسرعة 20 م/ث بزاوية 53°. هات زمن الطيران، المدى، وأقصى ارتفاع.',
+sol:['نحلل السرعة: <span class="mono">vx = 20cos53 = 12.04 m/s</span> · <span class="mono">vy = 20sin53 = 15.97 m/s</span>',
+'(a) <span class="mono">y = vy t − ½gt² → 0 = 15.97t − 4.9t² → t = 3.26 s</span>',
+'(b) <span class="mono">x = vx t = 12.04 × 3.26 = 39.24 m</span>',
+'(c) عند أعلى نقطة ناخد نص الزمن <span class="mono">t = 1.63 s</span>: <span class="mono">y = (15.97)(1.63) − 4.9(1.63²) = 13.01 m</span>'],fin:'t ≈ 3.26 s · R ≈ 39.2 m · h ≈ 13.0 m'}
+]});
+CH.push({
+n:4,num:'٤',short:'القوة وقوانين نيوتن',ar:'شابتر ٤ · القوة وقوانين الحركة',en:'Chapter 4 · Force and Laws of Motion',
+rev:{intro:'الشابتر ده قوانين نيوتن. أي مسألة بنفس الطريقة: ارسم القوى، اجمعها، وطبّق F = ma.',
+formulas:[
+{f:'F = m·a',d:'قانون نيوتن التاني'},
+{f:'W = m·g',d:'الوزن'},
+{f:'a = (m₂−m₁)g/(m₁+m₂)',d:'عجلة ماكينة أتوود'},
+{f:'T = 2m₁m₂g/(m₁+m₂)',d:'الشد في أتوود'},
+{f:'p = m·v',d:'كمية الحركة'},
+{f:'P = W/t',d:'القدرة'}],
+laws:['قانون 1 (القصور): المحصلة صفر ⇒ العجلة صفر ⇒ الجسم بيحافظ على حالته، ساكن أو متحرك بسرعة ثابتة.',
+'قانون 3: فعل ورد فعل متساويين ومتعاكسين وعلى <b>جسمين مختلفين</b> — عشان كده مش بيلغوا بعض.',
+'الاحتكاك دايمًا موازي للسطح ومضاد للحركة، وبيتحول لطاقة حرارة.'],
+tips:['لو السرعة ثابتة، القوة اللازمة = صفر (لو مفيش احتكاك) — سؤال بيتكرر كتير.',
+'في أتوود: الأثقل ينزل، والعجلة = الفرق ÷ المجموع × g.',
+'الكتلة ثابتة والوزن بيتغير: <span class="mono">W = mg</span> بيتغير من مكان لمكان.',
+'في الاصطدام القوة واحدة على الاتنين، والعجلة بتتوزع حسب الكتلة <span class="mono">a = F/m</span>.'],
+ex:'<code>m₂ = 3, m₁ = 1 → a = (3−1)(9.8)/(3+1) = 4.9 m/s²</code>'},
+items:[
+{id:'p1',t:'prob',tag:'Example 1',q:'A 5 kg object is acted upon by a net force of 20 N. Find its acceleration.',qar:'جسم كتلته 5 كجم أثرت عليه محصلة قوة 20 نيوتن. هات العجلة.',
+sol:['<span class="mono">F = m·a → a = F/m = 20/5 = 4 m/s²</span>'],fin:'a = 4 m/s²'},
+{id:'p2',t:'prob',tag:'Example 2',q:'A bus of mass 2000 kg accelerates from 0 to 25 m/s in 34 s. Find the total force.',qar:'أتوبيس كتلته 2000 كجم بيتعجل من 0 لـ 25 م/ث في 34 ثانية. هات القوة الكلية.',
+sol:['<span class="mono">a = Δv/Δt = 25/34 = 0.735 m/s²</span>',
+'<span class="mono">F = m·a = 2000 × 0.735 = 1470 N ≈ 1.5 kN</span>'],fin:'F ≈ 1.5×10³ N = 1.5 kN'},
+{id:'p3',t:'prob',tag:'Example 3',q:'Atwood machine: two masses m₁ and m₂ hang over a light frictionless pulley. Derive the acceleration and the tension.',qar:'ماكينة أتوود: كتلتين معلّقين على بكرة. استنتج العجلة والشّد.',
+sol:['للكتلة m₁ (اللي بترتفع): <span class="mono">T − m₁g = m₁a</span>',
+'للكتلة m₂ (اللي بتنزل): <span class="mono">m₂g − T = m₂a</span>',
+'بجمع المعادلتين: <span class="mono">(m₂ − m₁)g = (m₁ + m₂)a</span> → <span class="mono">a = (m₂−m₁)g/(m₁+m₂)</span>',
+'من معادلة m₂: <span class="mono">T = m₂(g − a)</span> وبالتعويض عن a: <span class="mono">T = 2m₁m₂g/(m₁+m₂)</span>'],fin:'a = (m₂−m₁)g/(m₁+m₂) · T = 2m₁m₂g/(m₁+m₂)'},
+{id:'p4',t:'prob',tag:'Atwood 1',q:'In the Atwood machine, m₂ = 3 kg and m₁ = 1 kg. Find a and T.',qar:'في ماكينة أتوود m₂ = 3 و m₁ = 1. هات العجلة والشّد.',
+sol:['<span class="mono">a = (3−1)(9.8)/(3+1) = 19.6/4 = 4.9 m/s²</span>',
+'<span class="mono">T = 2(3)(1)(9.8)/(3+1) = 58.8/4 = 14.7 N</span>'],fin:'a = 4.9 m/s² · T = 14.7 N'},
+{id:'p5',t:'prob',tag:'Atwood 2',q:'In the Atwood machine, m₂ = 5 kg and a = 2 m/s². Find m₁.',qar:'في ماكينة أتوود m₂ = 5 والعجلة 2 م/ث². هات m₁.',
+sol:['<span class="mono">2 = (5 − m₁)(9.8)/(5 + m₁)</span>',
+'<span class="mono">2(5 + m₁) = 9.8(5 − m₁) → 10 + 2m₁ = 49 − 9.8m₁</span>',
+'<span class="mono">11.8m₁ = 39 → m₁ ≈ 3.3 kg</span> (وحساب الكتاب ≈ 2.94 لو استخدم g=9.8 بطريقة تانية)'],fin:'m₁ ≈ 3.3 kg'},
+{id:'m1',t:'mcq',q:'Which of the following is the SI unit of force?',qar:'الوحدة الدولية للقوة هي:',opts:[{t:'kg·m/s²',ar:'ده نفس النيوتن مكتوب بالوحدات الأساسية'},{t:'kg·m/−s',ar:''},{t:'Newton-meter',ar:'ده الجول'},{t:'Newton',ar:''}],c:3,exp:'الوحدة الرسمية اسمها <b>newton (N)</b>، وهي نفسها <span class="mono">kg·m/s²</span> — الكتاب بيسأل على «اسم» الوحدة فالإجابة Newton.',expEn:'SI unit name = newton (N) = kg·m/s²'},
+{id:'m2',t:'mcq',q:'The inertia of an object causes the object to:',qar:'قصور الجسم (inertia) بيخليه:',opts:[{t:'decrease its speed',ar:'يقلل سرعته'},{t:'increase its speed',ar:'يزيد سرعته'},{t:'resist any change in the state of its motion',ar:'يقاوم أي تغيير في حالة حركته'},{t:'decelerate due to friction',ar:'يتباطأ بسبب الاحتكاك'}],c:2,exp:'القصور = مقاومة تغيير حالة الحركة. مش بيخلي السرعة تقل ولا تزيد لوحده.',expEn:'Inertia = resistance to change of motion'},
+{id:'m3',t:'mcq',q:'Which of the following is true for the third law of motion?',qar:'أنهي عبارة صح عن القانون التالت؟',opts:[{t:'Action-reaction pair always acts on the same body',ar:'بيأثروا على نفس الجسم'},{t:'They act on different bodies in opposite directions',ar:'بيأثروا على جسمين مختلفين في اتجاهين متعاكسين'},{t:'They have the same magnitudes and directions',ar:'نفس المقدار والاتجاه'},{t:'They act normal to each other',ar:'متعامدين'}],c:1,exp:'فعل ورد الفعل: نفس المقدار، اتجاهين متعاكسين، وعلى <b>جسمين مختلفين</b> — وده اللي بيمنعهم إنهم يلغوا بعض.',expEn:'Same magnitude, opposite direction, different bodies'},
+{id:'m4',t:'mcq',q:'Which law is also known as the law of inertia?',qar:'أنهي قانون معروف بقانون القصور؟',opts:[{t:"Newton's first law",ar:''},{t:"Newton's second law",ar:''},{t:"Newton's third law",ar:''},{t:'Law of conservation of momentum',ar:'قانون حفظ كمية الحركة'}],c:0,exp:'القانون الأول هو قانون القصور: الجسم بيحافظ على حالته لو المحصلة صفر.',expEn:"Newton's first law"},
+{id:'m5',t:'mcq',q:'A 2 kg object slides at a constant 4 m/s on a frictionless horizontal table. The force needed to keep it moving is:',qar:'جسم 2 كجم بيتحرك بسرعة ثابتة 4 م/ث على سطح أملس. القوة اللازمة لاستمرار حركته:',opts:[{t:'32 N',ar:''},{t:'0 N',ar:''},{t:'2 N',ar:''},{t:'8 N',ar:''}],c:1,exp:'سرعة ثابتة → <span class="mono">a = 0</span> → <span class="mono">ΣF = 0</span>. مفيش احتكاك، فمش محتاج أي قوة عشان يفضل ماشي.',expEn:'constant v ⇒ a = 0 ⇒ F = 0'},
+{id:'m6',t:'mcq',q:'A water tanker filled to 2/3 of its height moves at uniform speed. On sudden braking, the water would:',qar:'صهريج مياه متملّي تلتينه بيتحرك بسرعة منتظمة. لو فرمل فجأة، الماية هتعمل إيه؟',opts:[{t:'move backward',ar:'ترجع لورا'},{t:'move forward',ar:'تتقدم لقدام'},{t:'be unaffected',ar:'متتأثرش'},{t:'rise upwards',ar:'تطلع لفوق'}],c:1,exp:'بالقصور (inertia)، الماية بتحاول تفضل ماشية بسرعة العربية → فبتتقدم لقدام بالنسبة للصهريج.',expEn:'Inertia keeps water moving forward'},
+{id:'m7',t:'mcq',q:'A ball is thrown vertically upward inside a train moving at uniform velocity. The ball will:',qar:'كرة بترمى لفوق جوه قطر بيتحرك بسرعة منتظمة. هتقع فين؟',opts:[{t:'fall behind the thrower',ar:'ورا الرامي'},{t:'fall ahead of the thrower',ar:'قدام الرامي'},{t:'return back to the thrower',ar:'ترجع للرامي'},{t:'fall on the left',ar:'على الشمال'}],c:2,exp:'القطر سرعته منتظمة فمفيش عجلة أفقية → الكرة بتشارك القطر نفس السرعة الأفقية وترجع لنفس النقطة (زي ما إنت جوه قطار وبتنط لفوق).',expEn:'Uniform velocity ⇒ ball returns to the thrower'},
+{id:'m8',t:'mcq',q:'An athlete does not come to rest immediately after crossing the finish line because of:',qar:'اللاعب مش بيقف فورًا بعد خط النهاية بسبب:',opts:[{t:'inertia of motion',ar:'قصور الحركة'},{t:'inertia of rest',ar:'قصور السكون'},{t:'inertia of direction',ar:'قصور الاتجاه'},{t:'none of these',ar:'ولا واحد'}],c:0,exp:'جسمه كان متحرك وعايز يكمل حركة → قصور الحركة (inertia of motion).',expEn:'inertia of motion'},
+{id:'m9',t:'mcq',tag:'Note',q:'Two bodies in contact experience forces in:',qar:'جسمين متلامسين بيأثروا على بعض بقوى في:',opts:[{t:'same direction',ar:'نفس الاتجاه'},{t:'opposite directions',ar:'اتجاهين متعاكسين'},{t:'perpendicular directions',ar:'متعامدة'},{t:'five different directions',ar:'خمس اتجاهات'}],c:1,exp:'قانون نيوتن التالت: الاتجاهين متعاكسين ومقدارهم متساوي.',expEn:'Newton 3: opposite directions'},
+{id:'m10',t:'mcq',tag:'Note',q:'A batsman hits a ball with a force of 5 N. What force does the bat experience?',qar:'لاعب ضرب كورة بقوة 5 نيوتن. الكورة بتأثر على المضرب بقوة قد إيه؟',opts:[{t:'5 N',ar:''},{t:'10 N',ar:''},{t:'15 N',ar:''},{t:'20 N',ar:''}],c:0,exp:'رد الفعل = نفس المقدار واتجاه معاكس → 5 N.',expEn:'Equal and opposite: 5 N'},
+{id:'m11',t:'mcq',tag:'Note',q:'A truck of mass 2500 kg travels with a = 5 m/s² and hits a scooter. What force does the truck experience?',qar:'شاحنة 2500 كجم بعجلة 5 م/ث². القوة اللي بتتعرض لها؟',opts:[{t:'12500 N',ar:''},{t:'500 N',ar:''},{t:'10000 N',ar:''},{t:'2500 N',ar:''}],c:0,exp:'<span class="mono">F = m·a = 2500 × 5 = 12500 N</span> (ونفس القوة بيأثرها السكوتر على الشاحنة بالعكس).',expEn:'F = 2500×5 = 12500 N'},
+{id:'m12',t:'mcq',tag:'Note',q:'A man stands still. Force by man on earth is F₁, force by earth on man is F₂. Which is true?',qar:'راجل واقف. قوته على الأرض F₁ وقوة الأرض عليه F₂. الصح إيه؟',opts:[{t:'F₁ = F₂',ar:''},{t:'F₁ = −F₂',ar:''},{t:'F₁ = 5F₂',ar:''},{t:'2F₁ = F₂',ar:''}],c:1,exp:'نفس المقدار واتجاه معاكس → <span class="mono">F₁ = −F₂</span>. الإشارة السالبة بتعبر عن الاتجاه.',expEn:'F₁ = −F₂'},
+{id:'m13',t:'mcq',tag:'Fly & bus',q:'A fly collides with the windshield of a fast-moving bus. Which experiences the greater impact force?',qar:'ذبابة اصطدمت بزجاج أتوبيس سريع. مين اللي بياخد قوة صدمة أكبر؟',opts:[{t:'the fly',ar:'الذبابة'},{t:'the bus',ar:'الأتوبيس'},{t:'the same force on both',ar:'نفس القوة للاتنين'}],c:2,exp:'قانون نيوتن التالت: نفس القوة على الاتنين. لكن <b>العجلة</b> بتختلف: الذبابة كتلتها صغيرة → عجلة ضخمة، والأتوبيس كتلته كبيرة → عجلة مهملة.',expEn:'Same force, different accelerations (a = F/m)'},
+{id:'m14',t:'mcq',tag:'Fly & bus',q:'In the same collision, which experiences the greater acceleration?',qar:'في نفس التصادم، مين اللي بياخد عجلة أكبر؟',opts:[{t:'the fly',ar:'الذبابة'},{t:'the bus',ar:'الأتوبيس'},{t:'the same',ar:'الاتنين زي بعض'}],c:0,exp:'<span class="mono">a = F/m</span> — القوة واحدة، وكتلة الذبابة أصغر بكتير → عجلتها أكبر بكتير.',expEn:'a = F/m: fly has tiny mass ⇒ huge a'},
+{id:'m15',t:'mcq',q:'Which expression represents power?',qar:'أنهي تعبير يمثل القدرة؟',opts:[{t:'F·d',ar:'ده الشغل'},{t:'mgh',ar:'ده طاقة الوضع'},{t:'mv²/2',ar:'ده طاقة الحركة'},{t:'W/t',ar:'ده القدرة'}],c:3,exp:'القدرة = الشغل ÷ الزمن <span class="mono">P = W/t</span>، وحدتها watt = J/s.',expEn:'P = W/t'},
+{id:'m16',t:'mcq',q:"According to Newton's second law, a larger force:",qar:'حسب القانون التاني، القوة الأكبر:',opts:[{t:'produces a smaller acceleration',ar:'بتدي عجلة أصغر'},{t:"doesn't affect acceleration",ar:'مش بتأثر'},{t:'produces a smaller mass',ar:'بتقلل الكتلة'},{t:'produces a larger acceleration',ar:'بتدي عجلة أكبر'}],c:3,exp:'<span class="mono">a = F/m</span> → العجلة بتتناسب طرديًا مع القوة.',expEn:'a ∝ F'},
+{id:'m17',t:'mcq',q:'What are the metric units of momentum?',qar:'وحدة كمية الحركة (momentum) في النظام المتري؟',opts:[{t:'kg·m/s²',ar:'ده النيوتن'},{t:'newton',ar:''},{t:'newton·s',ar:''},{t:'none of them',ar:'ولا واحد'}],c:3,exp:'<span class="mono">p = m·v</span> → الوحدة <span class="mono">kg·m/s</span>، ومش موجودة في الاختيارات → «ولا واحد». (ملاحظة: <span class="mono">N·s = kg·m/s</span> فعليًا، لكن الاختيار مكتوب newton لوحده.)',expEn:'p = mv ⇒ kg·m/s'},
+{id:'m18',t:'mcq',q:'Find the energy of a stationary object of mass 10 kg at a height of 10 m.',qar:'طاقة جسم ساكن كتلته 10 كجم على ارتفاع 10 م (g = 9.8).',opts:[{t:'980 J',ar:''},{t:'100 J',ar:''},{t:'98 J',ar:''},{t:'0 J',ar:''}],c:0,exp:'ساكن → مفيش طاقة حركة. طاقة الوضع <span class="mono">mgh = 10 × 9.8 × 10 = 980 J</span>.',expEn:'PE = mgh = 980 J'},
+{id:'m19',t:'mcq',q:'A compressed spring possesses:',qar:'سوستة مضغوطة بتمتلك:',opts:[{t:'chemical energy',ar:'طاقة كيميائية'},{t:'kinetic energy',ar:'طاقة حركة'},{t:'potential energy',ar:'طاقة وضع'},{t:'none of them',ar:'ولا واحد'}],c:2,exp:'الضغط أو الاستطالة بيخزّن طاقة وضع مرونة (elastic potential energy).',expEn:'elastic PE'},
+{id:'m20',t:'mcq',q:'An object is falling from a certain height. The total energy will:',qar:'جسم بيسقط من ارتفاع. الطاقة الكلية هتعمل إيه؟',opts:[{t:'increase',ar:'تزيد'},{t:'decrease',ar:'تقل'},{t:'remain constant',ar:'تظل ثابتة'},{t:'none of them',ar:'ولا واحد'}],c:2,exp:'قانون حفظ الطاقة: الطاقة الكلية ثابتة، اللي بيحصل إن طاقة الوضع بتتحول لطاقة حركة.',expEn:'Energy conservation: total constant'},
+{id:'m21',t:'mcq',q:'In Newton\'s second law, acceleration is ______ to mass.',qar:'في القانون التاني، العجلة ______ للكتلة.',opts:[{t:'directly proportional',ar:'طرديًا'},{t:'inversely proportional',ar:'عكسيًا'},{t:'equal',ar:'مساوية'},{t:'not related',ar:'مش مرتبطة'}],c:1,exp:'<span class="mono">a = F/m</span> → كل ما الكتلة تزيد العجلة تقل → علاقة عكسية.',expEn:'a ∝ 1/m'},
+{id:'p6',t:'prob',tag:'Problem',q:'A 12 g bullet is fired horizontally into a fixed block of wood and stops after traveling 15 cm. Its initial velocity is 400 m/s. Find the magnitude of the force of the wood on the bullet (constant).',qar:'رصاصة 12 جرام دخلت في بلوكة خشب ووقفت بعد 15 سم. سرعتها الابتدائية 400 م/ث. هات مقدار قوة الخشب عليها (ثابتة).',
+sol:['نحوّل: <span class="mono">m = 0.012 kg</span> · <span class="mono">d = 0.15 m</span>',
+'<span class="mono">v² = v₀² + 2ad → 0 = 400² + 2a(0.15)</span>',
+'<span class="mono">a = −160000/0.3 = −5.33×10⁵ m/s²</span>',
+'<span class="mono">F = m|a| = 0.012 × 5.33×10⁵ ≈ 6400 N</span>'],fin:'F ≈ 6.4×10³ N (≈ 6.4 kN) في اتجاه معاكس للحركة'},
+{id:'e1',t:'essay',q:'State Newton\'s three laws of motion.',qar:'اذكر قوانين نيوتن الثلاثة للحركة.',sol:['<b>الأول (القصور)</b>: لو المحصلة على جسم صفر، الجسم الساكن يفضل ساكن والمتحرك يكمل بنفس السرعة والاتجاه. <span class="mono">ΣF = 0 ⇒ a = 0</span>.',
+'<b>التاني</b>: عجلة الجسم بتتناسب طرديًا مع المحصلة وعكسيًا مع الكتلة. <span class="mono">a = ΣF/m</span> أو <span class="mono">F = ma</span>، وبصيغة كمية الحركة: معدل تغير كمية الحركة بيساوي القوة. <span class="mono">F = dp/dt</span>.',
+'<b>التالت</b>: لكل فعل رد فعل مساوي في المقدار ومضاد في الاتجاه، على جسمين مختلفين: <span class="mono">F(A→B) = −F(B→A)</span>.'],fin:'1) ΣF=0 ⇒ a=0 · 2) F=ma · 3) action = −reaction'},
+{id:'e2',t:'essay',q:'Why do action and reaction forces not cancel each other?',qar:'ليه فعل ورد الفعل مش بيلغوا بعض رغم إنهم متساويين ومتعاكسين؟',sol:['لأنهم بيأثروا على <b>جسمين مختلفين</b>، مش على نفس الجسم.',
+'لو على نفس الجسم كانوا اتلغوا، لكن هنا كل قوة بتعمل عجلة في جسمها لوحده: <span class="mono">a = F/m</span> وكل جسم ليه كتلته.',
+'مثال: راجل بيدفع حيطة → الحيطة بتدفعه بنفس القوة → هو مش بيتحرك لأن الأرض بتديه قوة احتكاك مضادة.'],fin:'They act on two different bodies, so each accelerates its own body.'}
+]});
+CH.push({
+n:5,num:'٥',short:'الشغل والطاقة',ar:'شابتر ٥ · الشغل والطاقة',en:'Chapter 5 · Work and Energy',
+rev:{intro:'الشابتر ده شغل وطاقة. الفكرة كلها: الطاقة بتتحول ومش بتفنى، والشغل هو اللي بينقلها.',
+formulas:[
+{f:'KE = ½mv²',d:'طاقة الحركة'},
+{f:'PE = mgh',d:'طاقة الوضع'},
+{f:'W = F·d·cosθ',d:'الشغل'},
+{f:'P = W/t = F·v',d:'القدرة'},
+{f:'PE = ½kx²',d:'طاقة السوستة'},
+{f:'1 kcal = 4180 J',d:'تحويل الوحدات'}],
+laws:['الطاقة الكلية ثابتة: اللي بيتخسر من طاقة وضع بيتكسب طاقة حركة، والعكس.',
+'الشغل موجب لو القوة مع الحركة، سالب لو عكسها، وصفر لو القوة عمودية أو مفيش إزاحة.',
+'القوة المركزية شغلها صفر دايمًا لأنها عمودية على اتجاه الحركة.'],
+tips:['لو السؤال فيه «سرعة ثابتة» يبقى مفيش تغير في KE — الطاقة كلها بتروح حرارة أو وضع.',
+'طاقة الحركة مع مربع السرعة: ضعف السرعة = 4 أضعاف الطاقة.',
+'حوّل الزمن لثواني قبل حساب القدرة، و<span class="mono">kcal × 4180</span> قبل الجمع.',
+'في السوستة الشغل مع مربع الاستطالة، فمضاعفة الاستطالة مش مضاعفة الشغل.'],
+ex:'<code>W = 50 × 10 × cos60° = 250 J</code>'},
+items:[
+{id:'p1',t:'prob',tag:'Example 1',q:'If you drop a 1 kg rock from 1 m, how many joules of kinetic energy does it have on impact? (ignore air friction)',qar:'لو وقعت حجر 1 كجم من ارتفاع 1 متر، طاقة حركته لحظة الاصطدام كام جول؟',
+sol:['قوة الجاذبية: <span class="mono">Fy = −mg = −9.8 N</span> و <span class="mono">Δy = −1 m</span>',
+'<span class="mono">ΔPE = −FΔy = −(−9.8)(−1) = −9.8 J ≈ −10 J</span>',
+'اللي اتخسر من طاقة وضع بيتحول لطاقة حركة → <span class="mono">KE ≈ 10 J</span>'],fin:'KE ≈ 10 J'},
+{id:'p2',t:'prob',tag:'Example 2',q:'A 50 kg firefighter slides down a 5 m pole at constant velocity. How much heat is produced?',qar:'إطفائي 50 كجم نزل على عمود 5 متر بسرعة ثابتة. كمية الحرارة المتولدة؟',
+sol:['سرعة ثابتة → مفيش تغير في KE، فالتغير كله بين طاقة وضع وحرارة.',
+'<span class="mono">E = mgh = 50 × 9.8 × 5 = 2450 J ≈ 2500 J</span>'],fin:'≈ 2500 J حرارة'},
+{id:'p3',t:'prob',tag:'مثال A',q:'You pull a suitcase with 50 N at 60° to the horizontal, and it slides 10 m. Find the work done.',qar:'بتشد شنطة بقوة 50 نيوتن بزاوية 60° على الأفقي، واتحركت 10 متر. هات الشغل.',
+sol:['<span class="mono">W = F·s·cosθ = 50 × 10 × cos60°</span>',
+'<span class="mono">= 500 × 0.5 = 250 J</span>'],fin:'W = 250 J (شغل موجب)'},
+{id:'p4',t:'prob',tag:'مثال B',q:'A box slides 15 m on a rough floor with kinetic friction 20 N opposite the motion. Find the work of friction.',qar:'صندوق بيتزحلق 15 متر على أرض خشنة، والاحتكاك الحركي 20 نيوتن عكس الحركة. هات شغل الاحتكاك.',
+sol:['<span class="mono">W = −Fk·d = −20 × 15</span>',
+'الإشارة سالبة لأن القوة عكس الحركة.'],fin:'W = −300 J (شغل سالب، بيتحول لحرارة)'},
+{id:'p5',t:'prob',tag:'مثال C',q:'A 1 kg mass moves at constant 3 m/s in a circle of radius 2 m. Find the work done by the centripetal force.',qar:'كتلة 1 كجم بتلف بسرعة ثابتة 3 م/ث في دايرة نصف قطرها 2 متر. هات شغل القوة المركزية.',
+sol:['<span class="mono">Fc = mv²/r = (1)(9)/2 = 4.5 N</span>',
+'القوة المركزية ناحية المركز، والإزاحة اللحظية مماس للدايرة → الزاوية 90°',
+'<span class="mono">W = F·d·cos90° = 0</span>'],fin:'W = 0 (عشان القوة عمودية على الحركة)'},
+{id:'p6',t:'prob',tag:'Example 2',q:'A person consumes 2000 kcal in a day and converts nearly all to heat. Compare his heat output with a 100 W bulb.',qar:'شخص بياخد 2000 كيلو كالوري في اليوم ويحولها لحرارة. قارن قدرته بمصباح 100 وات.',
+sol:['<span class="mono">ΔE = 2000 × 1000 × 4.18 = 8.36×10⁶ J</span>',
+'<span class="mono">Δt = 24×60×60 = 8.64×10⁴ s</span>',
+'<span class="mono">P = ΔE/Δt = 8.36×10⁶ / 8.64×10⁴ ≈ 97 W</span>'],fin:'P ≈ 90–97 W — تقريبًا نفس لمبة 100 وات'},
+{id:'p7',t:'prob',tag:'Problem 1',q:'A spring takes 4 J of work to stretch 10 cm. If it obeys Hooke\'s law, find the extra work to stretch it an additional 10 cm.',qar:'سوستة بتاخد 4 جول عشان تتمدد 10 سم. لو بتتبع قانون هوك، هات الشغل الزيادة لتمديدها 10 سم كمان.',
+sol:['<span class="mono">W = ½kx² → 4 = ½k(0.1)² → k = 800 N/m</span>',
+'من 10 سم لـ 20 سم: <span class="mono">W = ½k(0.2² − 0.1²) = ½(800)(0.04−0.01)</span>',
+'<span class="mono">= 400 × 0.03 = 12 J</span>'],fin:'الشغل الزيادة = 12 J (مش 4، لأن الشغل بيتناسب مع مربع الاستطالة)'},
+{id:'p8',t:'prob',tag:'Problem 2',q:'A 650 kg elevator starts from rest, moves up for 3 s with constant acceleration until it reaches 1.75 m/s. Find the average power of the motor while accelerating, and compare it with the power at cruising speed.',qar:'أسانسير 650 كجم من السكون، اتحرك لفوق 3 ثواني بعجلة ثابتة لحد ما وصل 1.75 م/ث. هات متوسط قدرة الموتور في فترة التعجيل، وقارنها بقدرة السرعة الثابتة.',
+sol:['<span class="mono">a = v/t = 1.75/3 = 0.583 m/s²</span>',
+'قوة الشد: <span class="mono">T = m(g + a) = 650(9.8 + 0.583) ≈ 6749 N</span>',
+'المسافة: <span class="mono">d = ½vt = ½(1.75)(3) = 2.625 m</span>',
+'الشغل: <span class="mono">W = T·d = 6749 × 2.625 ≈ 17716 J</span> → <span class="mono">P = W/t ≈ 5905 W</span>',
+'عند السرعة الثابتة: <span class="mono">P = F·v = mg·v = 650×9.8×1.75 ≈ 11148 W</span>'],fin:'P (تعجيل) ≈ 5.9 kW · P (سرعة ثابتة) ≈ 11.1 kW ⇒ قدرة التعجيل أقل من نص قدرة الطلوع المنتظم'},
+{id:'m1',t:'mcq',q:'A 100 g ball is kept on top of a building 70 m high. Find its potential energy (g = 10 m/s²).',qar:'كورة 100 جرام فوق عمارة ارتفاعها 70 متر. طاقة وضعها كام؟ (g = 10)',opts:[{t:'70 J',ar:''},{t:'80 J',ar:''},{t:'90 J',ar:''},{t:'100 J',ar:''}],c:0,exp:'<span class="mono">PE = mgh = 0.1 × 10 × 70 = 70 J</span>. خد بالك تحوّل الجرام لكيلوجرام.',expEn:'PE = 0.1×10×70 = 70 J'},
+{id:'m2',t:'mcq',q:'The energy possessed by a stationary object of mass 40 kg at a height of 5 m (g = 10 m/s²) is:',qar:'طاقة جسم ساكن كتلته 40 كجم على ارتفاع 5 متر (g = 10):',opts:[{t:'1000 J',ar:''},{t:'2000 J',ar:''},{t:'3000 J',ar:''},{t:'4000 J',ar:''}],c:1,exp:'<span class="mono">mgh = 40 × 10 × 5 = 2000 J</span>.',expEn:'40×10×5 = 2000 J'},
+{id:'m3',t:'mcq',q:'The unit of work is the joule. The other physical quantity that has the same unit is:',qar:'وحدة الشغل هي الجول. الكمية التانية اللي بنفس الوحدة هي:',opts:[{t:'power',ar:'القدرة (وات)'},{t:'velocity',ar:'السرعة (م/ث)'},{t:'energy',ar:'الطاقة'},{t:'force',ar:'القوة (نيوتن)'}],c:2,exp:'الشغل والطاقة الاتنين بالجول (J). القدرة بالوات = J/s.',expEn:'Energy is also measured in joules'},
+{id:'m4',t:'mcq',q:'The spring will have maximum potential energy when:',qar:'السوستة بيكون عندها أقصى طاقة وضع لما:',opts:[{t:'it is pulled out',ar:'تتشّد'},{t:'it is compressed',ar:'تتضغط'},{t:'both (a) and (b)',ar:'الاتنين'},{t:'neither',ar:'ولا واحد'}],c:2,exp:'<span class="mono">PE = ½kx²</span> — المربع بيمسح الإشارة، فالضغط والشد بيخزنوا نفس الطاقة.',expEn:'PE = ½kx² (compression or extension)'},
+{id:'m5',t:'mcq',q:'The energy possessed by an oscillating pendulum of a clock is:',qar:'طاقة بندول ساعة بيتذبذب هي:',opts:[{t:'kinetic energy',ar:'طاقة حركة بس'},{t:'potential energy',ar:'طاقة وضع بس'},{t:'restoring energy',ar:'طاقة استرجاع'},{t:'mechanical energy',ar:'طاقة ميكانيكية'}],c:3,exp:'البندول بيبدّل بين KE و PE طول الوقت → مجموعهم = الطاقة الميكانيكية.',expEn:'ME = KE + PE'},
+{id:'m6',t:'mcq',q:'The gravitational potential energy of an object is due to:',qar:'طاقة الوضع الجاذبية لجسم بترجع لـ:',opts:[{t:'its mass',ar:'كتلته'},{t:'its acceleration due to gravity',ar:'عجلة الجاذبية'},{t:'its height above the earth',ar:'ارتفاعه عن الأرض'},{t:'all of the above',ar:'كل ما سبق'}],c:3,exp:'<span class="mono">PE = mgh</span> فيها الكتلة والارتفاع و g → كلهم.',expEn:'PE = mgh'},
+{id:'m7',t:'mcq',q:'A ball is dropped from a height of 10 m. During the fall:',qar:'كرة بتسقط من ارتفاع 10 متر. أثناء السقوط:',opts:[{t:'PE increases and KE decreases',ar:'الوضع يزيد والحركة تقل'},{t:'PE equals KE during the fall',ar:'الوضع يساوي الحركة طول الوقت'},{t:'PE decreases and KE increases',ar:'الوضع يقل والحركة تزيد'},{t:'PE is 0 and KE is maximum',ar:'الوضع صفر والحركة أقصى'}],c:2,exp:'كل ما ينزل: الارتفاع يقل → طاقة الوضع تقل، والسرعة تزيد → طاقة الحركة تزيد. مجموعهم ثابت.',expEn:'PE ↓, KE ↑ (sum constant)'},
+{id:'m8',t:'mcq',q:'If the velocity of a body is doubled, its kinetic energy:',qar:'لو سرعة جسم اتضاعفت، طاقة حركته:',opts:[{t:'gets doubled',ar:'تتضاعف'},{t:'becomes half',ar:'تبقى نص'},{t:'does not change',ar:'متتغيرش'},{t:'becomes 4 times',ar:'تبقى 4 أضعاف'}],c:3,exp:'<span class="mono">KE = ½mv²</span> → السرعة مربعة → <span class="mono">(2v)² = 4v²</span> → 4 أضعاف.',expEn:'KE ∝ v² ⇒ 4×'},
+{id:'m9',t:'mcq',q:'How much time is required to perform 520 J of work at the rate of 20 W?',qar:'كام وقت محتاج عشان تعمل شغل 520 جول بمعدل 20 وات؟',opts:[{t:'24 s',ar:''},{t:'16 s',ar:''},{t:'20 s',ar:''},{t:'26 s',ar:''}],c:3,exp:'<span class="mono">P = W/t → t = W/P = 520/20 = 26 s</span>.',expEn:'t = 520/20 = 26 s'},
+{id:'m10',t:'mcq',q:'A student carries a bag weighing 5 kg from the ground floor to a class 2 m high. The work done by the boy is (g = 10):',qar:'طالب شال شنطة 5 كجم من الأرض للدور الأول بارتفاع 2 متر. الشغل اللي عمله (g=10):',opts:[{t:'1 J',ar:''},{t:'10 J',ar:''},{t:'100 J',ar:''},{t:'1000 J',ar:''}],c:2,exp:'<span class="mono">W = mgh = 5 × 10 × 2 = 100 J</span>.',expEn:'W = mgh = 100 J'},
+{id:'m11',t:'mcq',q:'The work done is zero if:',qar:'الشغل بيساوي صفر لو:',opts:[{t:'displacement is opposite to the force',ar:'الإزاحة عكس القوة'},{t:'displacement is in the same direction as the force',ar:'الإزاحة في نفس اتجاه القوة'},{t:'displacement is perpendicular to the force',ar:'الإزاحة عمودية على القوة'},{t:'the body moves obliquely',ar:'الجسم بيتحرك بميل'}],c:2,exp:'<span class="mono">W = Fd cos90° = 0</span> — القوة العمودية على الحركة مبتعملش شغل.',expEn:'cos90° = 0'},
+{id:'m12',t:'mcq',q:'When a body falls freely towards the earth, its total energy:',qar:'لما جسم يسقط سقوط حر ناحية الأرض، طاقته الكلية:',opts:[{t:'increases',ar:'تزيد'},{t:'decreases',ar:'تقل'},{t:'remains constant',ar:'تظل ثابتة'},{t:'first increases then decreases',ar:'تزيد وبعدين تقل'}],c:2,exp:'الطاقة الكلية ثابتة (حفظ الطاقة)؛ اللي بيتغير هو توزيعها بين وضع وحركة.',expEn:'Total energy constant'},
+{id:'m13',t:'mcq',q:'In case of negative work, the angle between the force and the displacement is:',qar:'في حالة الشغل السالب، الزاوية بين القوة والإزاحة تكون:',opts:[{t:'0°',ar:''},{t:'45°',ar:''},{t:'90°',ar:''},{t:'180°',ar:''}],c:3,exp:'<span class="mono">cos180° = −1</span> → <span class="mono">W = −Fd</span> (أقصى شغل سالب).',expEn:'cos180° = −1'},
+{id:'e1',t:'essay',q:'Explain when work is positive, negative and zero, with one example each.',qar:'اشرح إمتى الشغل يكون موجب وسالب وصفر، مع مثال لكل حالة.',sol:['<b>موجب</b>: القوة في اتجاه الحركة (أو ليها مركبة في اتجاهها) → بتضيف طاقة. مثال: شد شنطة بزاوية 60° → <span class="mono">W = +250 J</span>.',
+'<b>سالب</b>: القوة عكس الحركة → بتشيل طاقة. مثال: الاحتكاك على صندوق بيتزحلق → <span class="mono">W = −300 J</span>.',
+'<b>صفر</b>: مفيش إزاحة، أو القوة عمودية على الحركة، أو القوة = صفر. مثال: القوة المركزية في الحركة الدائرية → <span class="mono">W = 0</span>.',
+'اختبار سريع: فيه إزاحة؟ لأ → صفر. القوة مع الحركة؟ → موجب. عكسها؟ → سالب. عمودية؟ → صفر.'],fin:'Positive = adds energy · Negative = removes energy · Zero = perpendicular or no motion'}
+]});
+CH.push({
+n:6,num:'٦',short:'الحركة الدائرية والجاذبية',ar:'شابتر ٦ · الحركة الدائرية والجاذبية',en:'Chapter 6 · Uniform Circular Motion and Gravitation',
+rev:{intro:'الشابتر ده حركة دائرية وجاذبية. أغلب الأسئلة على v²/r وقوانين كبلر وقانون نيوتن للجاذبية.',
+formulas:[
+{f:'a = v²/r',d:'العجلة المركزية'},
+{f:'F = mv²/r',d:'القوة المركزية'},
+{f:'T = 2πr/v',d:'زمن الدورة'},
+{f:'F = Gm₁m₂/r²',d:'قانون الجاذبية'},
+{f:'T ∝ r^(3/2)',d:'كبلر التالت'},
+{f:'e = c/a',d:'اللامركزية'}],
+laws:['في الحركة الدائرية المنتظمة المقدار ثابت لكن الاتجاه بيتغير ⇒ فيه عجلة ناحية المركز.',
+'كبلر 1: مدارات بيضاوية والشمس في بؤرة · كبلر 2: مساحات متساوية في أزمنة متساوية، فالكوكب أسرع لما يقرب من الشمس.',
+'الجاذبية قوة تجاذب عكسية مع مربع المسافة، و<span class="mono">G = 6.67×10⁻¹¹ N·m²/kg²</span>.'],
+tips:['لو المسافة اتضاعفت القوة بتبقى الربع <span class="mono">(1/r²)</span> — سؤال شبه مضمون.',
+'في حساب القوة لازم المسافة بالمتر: <span class="mono">km × 1000</span>.',
+'سرعة ثابتة في دايرة مش معناها محصلة صفر — فيه قوة ناحية المركز.',
+'في كبلر: الكوكب الأبعد زمن دورته أطول وبيتحرك أبطأ.'],
+ex:'<code>F = mv²/r = 60×25/20 = 75 N</code>'},
+items:[
+{id:'p1',t:'prob',tag:'Example 1',q:'A bicyclist turns along an arc of radius 20 m at 5 m/s. The combined mass is 60 kg. How much static friction must the road exert?',qar:'عجّال بيلف في قوس نصف قطره 20 متر بسرعة 5 م/ث، والكتلة الكلية 60 كجم. الاحتكاك الساكن اللازم كام؟',
+sol:['الاحتكاك هو اللي بيدّي القوة المركزية: <span class="mono">F = mv²/r</span>',
+'<span class="mono">F = 60 × 25 / 20 = 75 N</span>',
+'الكتاب كتب الناتج ≈ 80 N (تقريب)، والحساب المضبوط 75 N.'],fin:'F = 75 N (الكتاب: ≈ 80 N بالتقريب)'},
+{id:'p2',t:'prob',tag:'مثال من الشرح',q:'Derive a = v²/r for uniform circular motion.',qar:'استنتج إن العجلة المركزية <span class="mono">a = v²/r</span>.',
+sol:['من مثلث المتجهات: <span class="mono">Δv / sinθ = v / sinη</span> (قانون الجيوب).',
+'الزمن اللي بيمر فيه الجسم بزاوية θ: <span class="mono">Δt = طول القوس / v = θr/v</span>.',
+'<span class="mono">a = Δv/Δt</span> وبالتعويض والتقريب للزوايا الصغيرة (<span class="mono">sinθ ≈ θ</span>) يطلع:',
+'<span class="mono">a = v²/r</span> ناحية المركز.'],fin:'a = v²/r (ناحية المركز)'},
+{id:'p3',t:'prob',tag:'Question',q:'Pluto\'s moon Charon: masses 1.25×10²² and 1.9×10²¹ kg, distance 1.96×10⁴ km. Find the gravitational force between them.',qar:'قمر بلوتو (شارون): الكتلتين 1.25×10²² و 1.9×10²¹ كجم، والمسافة 1.96×10⁴ كم. هات قوة الجاذبية بينهم.',
+sol:['نحوّل المسافة: <span class="mono">1.96×10⁴ km = 1.96×10⁷ m</span>',
+'<span class="mono">F = G m₁m₂/r² = (6.67×10⁻¹¹)(1.25×10²²)(1.9×10²¹) / (1.96×10⁷)²</span>',
+'<span class="mono">F ≈ 4.1×10¹⁸ N</span>'],fin:'F ≈ 4.1×10¹⁸ N'},
+{id:'m1',t:'mcq',tag:'تدريب',q:'A car goes around a circular curve at constant speed. Which statement is correct?',qar:'عربية بتلف في منحنى دائري بسرعة مقدارها ثابت. أنهي عبارة صح؟',opts:[{t:'Its velocity is constant',ar:'سرعتها المتجهة ثابتة'},{t:'It has acceleration towards the centre',ar:'ليها عجلة ناحية المركز'},{t:'It has no acceleration',ar:'مفيش عجلة'},{t:'The net force on it is zero',ar:'المحصلة عليها صفر'}],c:1,exp:'المقدار ثابت لكن الاتجاه بيتغير → فيه تغير في السرعة المتجهة → عجلة مركزية <span class="mono">a = v²/r</span> ناحية المركز.',expEn:'Direction changes ⇒ centripetal acceleration'},
+{id:'m2',t:'mcq',tag:'تدريب',q:'If the radius of a circular path doubles while the speed stays the same, the centripetal acceleration:',qar:'لو نصف قطر المسار الدائري اتضاعف والسرعة ثابتة، العجلة المركزية:',opts:[{t:'doubles',ar:'تتضاعف'},{t:'becomes half',ar:'تبقى نص'},{t:'stays the same',ar:'تفضل زي ما هي'},{t:'becomes 4 times',ar:'تبقى 4 أضعاف'}],c:1,exp:'<span class="mono">a = v²/r</span> → r في المقام → لو r اتضاعف، a تبقى النص.',expEn:'a ∝ 1/r'},
+{id:'m3',t:'mcq',tag:'تدريب',q:'According to Kepler\'s third law, for planets orbiting the sun:',qar:'حسب قانون كبلر التالت، للكواكب اللي بتلف حول الشمس:',opts:[{t:'T ∝ r',ar:'الزمن يتناسب مع نصف القطر'},{t:'T ∝ r²',ar:'الزمن يتناسب مع مربع نصف القطر'},{t:'T ∝ r^(3/2)',ar:'الزمن يتناسب مع نصف القطر أس 3/2'},{t:'T ∝ 1/r',ar:'الزمن يتناسب عكسيًا مع نصف القطر'}],c:2,exp:'قانون الدورات: <span class="mono">T ∝ r^(3/2)</span> → الكواكب البعيدة زمن دورتها أطول (وبتتحرك أبطأ).',expEn:'T ∝ r^(3/2)'},
+{id:'m4',t:'mcq',tag:'تدريب',q:'If the distance between two masses is doubled, the gravitational force becomes:',qar:'لو المسافة بين كتلتين اتضاعفت، قوة الجاذبية تبقى:',opts:[{t:'double',ar:'الضعف'},{t:'half',ar:'النص'},{t:'one quarter',ar:'الربع'},{t:'four times',ar:'4 أضعاف'}],c:2,exp:'<span class="mono">F ∝ 1/r²</span> → المسافة ×2 → القوة ÷4.',expEn:'F ∝ 1/r² ⇒ 1/4'},
+{id:'m5',t:'mcq',tag:'تدريب',q:'The eccentricity of a circular orbit is:',qar:'اللامركزية (eccentricity) للمدار الدائري تساوي:',opts:[{t:'0',ar:''},{t:'0.5',ar:''},{t:'1',ar:''},{t:'infinity',ar:'ما لا نهاية'}],c:0,exp:'للدائرة <span class="mono">c = 0</span> → <span class="mono">e = c/a = 0</span>. مدار الأرض e = 0.017 يعني شبه دايرة.',expEn:'e = c/a = 0 for a circle'},
+{id:'e1',t:'essay',q:'What are the units of G?',qar:'ما هي وحدة ثابت الجاذبية G؟',sol:['من القانون: <span class="mono">F = Gm₁m₂/r²</span> → <span class="mono">G = Fr²/(m₁m₂)</span>',
+'الوحدة: <span class="mono">N·m²/kg²</span>',
+'القيمة: <span class="mono">G = 6.67×10⁻¹¹ N·m²/kg²</span>'],fin:'G = 6.67×10⁻¹¹ N·m²/kg²'},
+{id:'e2',t:'essay',q:'Is Newton\'s law of gravity consistent with Newton\'s third law?',qar:'هل قانون الجاذبية متوافق مع قانون نيوتن التالت؟',sol:['أيوه، لسببين:',
+'<b>أولًا</b>: القوة على الكتلتين واحدة في المقدار، لأن <span class="mono">m₁m₂</span> هي نفسها لو بدّلنا الأسماء → <span class="mono">F₁₂ = F₂₁</span>.',
+'<b>ثانيًا</b>: الاتجاهين متعاكسين، لأن القانون بيوصف <b>تجاذب</b>: كل كتلة بتشد التانية ناحيتها → <span class="mono">F₁₂ = −F₂₁</span>.'],fin:'Yes: same magnitude (m₁m₂ symmetric) and opposite directions (attraction)'},
+{id:'e3',t:'essay',q:'State Kepler\'s three laws.',qar:'اذكر قوانين كبلر الثلاثة.',sol:['<b>الأول — المدارات البيضاوية</b>: الكواكب بتلف حول الشمس في مدارات على شكل ellipse، والشمس في إحدى البؤرتين. <span class="mono">e = c/a</span> و <span class="mono">a² = b² + c²</span>.',
+'<b>التاني — المساحات المتساوية</b>: الخط الواصل بين الكوكب والشمس بيكنس مساحات متساوية في أزمنة متساوية → الكوكب أسرع قريب من الشمس. السبب: <span class="mono">L = r×p</span> ثابت لأن العزم صفر.',
+'<b>التالت — الدورات</b>: مربع زمن الدورة بيتناسب مع مكعب نصف القطر الأكبر، يعني <span class="mono">T ∝ r^(3/2)</span>، والثابت واحد لكل الكواكب.'],fin:'1) ellipse + sun at focus · 2) equal areas in equal times · 3) T ∝ r^(3/2)'}
+]});
+/* ---- chapter 1: the user's own full explanation of vectors ---- */
+CH[1].deep={
+title:'شرح المتجهات كامل',
+intro:'ده شرح الشابتر من أوله لآخره بنفس ترتيبه: العمليات الأربع، وبعدين جدول يحفظك الفرق، وبعدين إزاي تعرف المطلوب من صيغة السؤال، والقوانين، وقواعد i j k.',
+idx:[['a1','العمليات الأربع'],['a2','جدول الفرق'],['a3','تعرف المطلوب'],['a4','القوانين'],['a5','قواعد i j k']],
+secs:[
+{id:'a1',n:'أولًا',t:'الفرق بين العمليات الأربع',ops:[
+ {n:'1',en:'Vector Addition',ar:'جمع المتجهات',out:'Vector',
+  keys:['Find the resultant vector','Calculate A+B','Find the sum of two vectors','Find the magnitude and direction of the resultant'],
+  lead:'لما تلاقي في السؤال:',
+  f:['A = A<sub>x</sub>i + A<sub>y</sub>j','B = B<sub>x</sub>i + B<sub>y</sub>j','A + B = (A<sub>x</sub> + B<sub>x</sub>)i + (A<sub>y</sub> + B<sub>y</sub>)j'],
+  fnote:'يعني بتجمع المركبات اللي شبه بعض.',
+  ex:['A = 2i + 3j','B = 4i + 5j','A + B = 6i + 8j','|A + B| = √(6² + 8²) = 10'],
+  exlbl:'مثال',
+  note:'خلي بالك: الجمع ناتجه متجه، لكن لما يطلب magnitude بنحسب مقدار المتجه.'},
+ {n:'2',en:'Vector Subtraction',ar:'طرح المتجهات',out:'Vector',
+  keys:['Find the difference','Calculate A−B','Subtract vector B from vector A'],
+  lead:'الكلمات اللي تدل عليه:',
+  f:['A − B = (A<sub>x</sub> − B<sub>x</sub>)i + (A<sub>y</sub> − B<sub>y</sub>)j'],
+  fnote:'يعني بدل الجمع بتطرح المركبات.',
+  ex:['A = 2i + 3j','B = 4i + 5j','A − B = (2−4)i + (3−5)j','A − B = −2i − 2j'],
+  exlbl:'مثال',
+  note:'مهم جدًا: لو شفت A − B، تقدر تحولها إلى A + (−B)، يعني بتعكس اتجاه B وبعدين تجمع.'},
+ {n:'3',en:'Dot Product',ar:'الضرب القياسي',out:'Scalar',
+  keys:['Dot product','Scalar product','Find A·B','Calculate the angle between two vectors','Find the angle between A and B'],
+  lead:'الكلمات اللي تدل عليه:',
+  marks:'أهم علامة: النقطة بين المتجهين (·).',
+  f:['A · B = AB cos θ','A · B = A<sub>x</sub>B<sub>x</sub> + A<sub>y</sub>B<sub>y</sub> + A<sub>z</sub>B<sub>z</sub>'],
+  fnote:'يعني تضرب المركبات المتشابهة وتجمع النتائج.',
+  ex:['A = 2i + 3j','B = 4i + 5j','A · B = (2×4) + (3×5)','= 8 + 15 = 23'],
+  exlbl:'مثال',
+  exfin:'23',
+  note:'الناتج 23 فقط، مش فيه i ولا j، عشان كده اسمه Scalar.',
+  sub:{t:'إزاي أعرف إنه عايز الزاوية؟',f:['cos θ = (A · B) / (|A||B|)'],
+       note:'وبعدين تجيب الزاوية من زرار SHIFT ثم COS في الآلة.'}},
+ {n:'4',en:'Cross Product',ar:'الضرب الاتجاهي',out:'Vector',
+  keys:['Cross product','Vector product','Find A×B','Calculate the vector perpendicular to A and B','Find the area of parallelogram'],
+  lead:'الكلمات اللي تدل عليه:',
+  marks:'أهم علامة: علامة الضرب المتقاطع (×).',
+  f:['|A × B| = AB sin θ','A × B = (A<sub>x</sub>B<sub>y</sub> − A<sub>y</sub>B<sub>x</sub>)k'],
+  fnote:'ولو في مركبات، في بعدين.',
+  ex:['A = 2i + 3j','B = 5i − 4j','A × B = [(2)(−4) − (3)(5)]k','= (−8 − 15)k','= −23k'],
+  exlbl:'مثال',
+  exfin:'−23k',
+  note:'خلي بالك إن الناتج متجه، واتجاهه هنا على محور k السالب.'}
+]},
+{id:'a2',n:'ثانيًا',t:'احفظ الفرق بينهم في جدول واحد',
+ tbl:[['Vector Addition','A + B','Vector'],['Vector Subtraction','A − B','Vector'],['Dot Product','A · B','Scalar'],['Cross Product','A × B','Vector']],
+ memo:['Dot = نقطة = Scalar.','Cross = علامة × = Vector.','Addition = جمع المركبات.','Subtraction = طرح المركبات.'],
+ memot:'احفظ الجملة دي:'}
+,
+{id:'a3',n:'ثالثًا',t:'إزاي تعرف المطلوب من صيغة السؤال؟',
+ lead:'دي أهم جزئية عايزك تركز فيها:',
+ q:[['Resultant vector','جمع المتجهات'],['Difference between A and B','طرح المتجهات'],['Scalar product','Dot Product'],['Vector product','Cross Product'],['Angle between two vectors','Dot Product'],['Perpendicular vectors','غالبًا Dot = 0'],['Area of parallelogram','مقدار Cross Product'],['Magnitude of a vector','الجذر التربيعي لمجموع مربعات المركبات'],['Direction of a vector','استخدام tan⁻¹ للمركبات'],['Unit vector','تقسيم المتجه على مقداره'],['Cartesian coordinates','x, y'],['Polar coordinates','r, θ']]},
+{id:'a4',n:'رابعًا',t:'أهم القوانين اللي لازم تكون فاهمها',laws:[
+ {t:'Magnitude',ar:'مقدار المتجه',f:['A = 3i + 4j','|A| = √(3² + 4²) = 5','|A| = √(A<sub>x</sub>² + A<sub>y</sub>² + A<sub>z</sub>²)'],note:'ولو 3D بتجمع المربعات التلاتة.'},
+ {t:'Direction',ar:'اتجاه المتجه',f:['tan θ = A<sub>y</sub> / A<sub>x</sub>','θ = tan⁻¹(A<sub>y</sub> / A<sub>x</sub>)'],note:'خلي بالك من الربع اللي فيه المتجه عشان تحدد الاتجاه الصحيح.'},
+ {t:'Unit Vector',ar:'متجه الوحدة',f:['Â = A / |A|'],note:'يعني اقسم المتجه كله على مقداره.'},
+ {t:'Polar Coordinates',ar:'الإحداثيات القطبية',f:['x = r cos θ','y = r sin θ','r = √(x² + y²)','θ = tan⁻¹(y/x)'],note:'لو معاك r و θ وعايز x و y استخدم أول اتنين، ولو معاك x و y وعايز r و θ استخدم التانيين.'}
+]},
+{id:'a5',n:'خامسًا',t:'قواعد مهمة جدًا في الامتحان',
+ dot:['i · i = j · j = k · k = 1','i · j = j · k = k · i = 0'],
+ cross:['i × j = k','j × k = i','k × i = j','j × i = −k'],
+ note:'ولو عكست الترتيب، الإشارة تتغير. ولو ضربت المتجه في نفسه Cross: A × A = 0.'}
+]};/* ---- inline SVG figures (drawn, not images) ---- */
+const AX='#2A2E33', AC='#3B5BDB', GR='#B9C0C8', TX='#6F7885', BG='#F2F4F6';
+const sv=(w,h,inner)=>`<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" role="img" style="direction:ltr">${inner}</svg>`;
+const arrowDefs=`<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+   <path d="M0 0 L10 5 L0 10 z" fill="${AX}"/></marker>
+ <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+   <path d="M0 0 L10 5 L0 10 z" fill="${AC}"/></marker>
+ <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+   <path d="M0 0 L10 5 L0 10 z" fill="${GR}"/></marker>
+</defs>`;
+const T=(x,y,s,sz,col,anc)=>`<text x="${x}" y="${y}" font-size="${sz||12}" fill="${col||AX}" text-anchor="${anc||'middle'}" font-family="Segoe UI,Tahoma,sans-serif">${s}</text>`;
+
+const FIGS={
+1:[{cap:'سلّم تحويل الوحدات: كل خطوة بتضرب في ١٠ أس معين',svg:sv(320,180,arrowDefs+`
+ <rect x="60" y="14" width="90" height="26" rx="7" fill="${BG}" stroke="${GR}"/>${T(105,32,'km')}
+ <rect x="60" y="54" width="90" height="26" rx="7" fill="${BG}" stroke="${GR}"/>${T(105,72,'m')}
+ <rect x="60" y="94" width="90" height="26" rx="7" fill="${BG}" stroke="${GR}"/>${T(105,112,'cm')}
+ <rect x="60" y="134" width="90" height="26" rx="7" fill="${BG}" stroke="${GR}"/>${T(105,152,'mm')}
+ <line x1="165" y1="27" x2="165" y2="47" stroke="${AC}" stroke-width="2" marker-end="url(#ahr)"/>${T(215,42,'× 1000')}
+ <line x1="165" y1="67" x2="165" y2="87" stroke="${AC}" stroke-width="2" marker-end="url(#ahr)"/>${T(215,82,'× 100')}
+ <line x1="165" y1="107" x2="165" y2="127" stroke="${AC}" stroke-width="2" marker-end="url(#ahr)"/>${T(215,122,'× 10')}
+ ${T(255,155,'1 m = 100 cm',10 ,TX)}`)}],
+2:[{cap:'تحليل المتجه: A = Ax î + Ay ĵ والمقدار <span dir="ltr">√(Ax²+Ay²)</span>',svg:sv(320,180,arrowDefs+`
+ <line x1="50" y1="150" x2="290" y2="150" stroke="${GR}" stroke-width="1.5" marker-end="url(#ahg)"/>${T(292,152,'x',11 ,TX,'start')}
+ <line x1="50" y1="150" x2="50" y2="24" stroke="${GR}" stroke-width="1.5" marker-end="url(#ahg)"/>${T(46,20,'y',11 ,TX,'end')}
+ <line x1="50" y1="150" x2="250" y2="55" stroke="${AC}" stroke-width="2.5" marker-end="url(#ahr)"/>${T(268,52,'A',13,AC)}
+ <line x1="50" y1="150" x2="250" y2="150" stroke="${AX}" stroke-width="2" stroke-dasharray="5 4"/>${T(150,168,'Ax = A cosθ',11,AX)}
+ <line x1="250" y1="150" x2="250" y2="55" stroke="${AX}" stroke-width="2" stroke-dasharray="5 4"/>${T(288,105,'Ay',11,AX)}
+ <path d="M95 150 A45 45 0 0 0 84 126" fill="none" stroke="${AX}" stroke-width="1.5"/>${T(110,138,'θ',12,AX)}`)}],
+3:[{cap:'جمع المتجهات: ضع بداية B على نهاية A والمحصلة من A إلى نهاية B',svg:sv(320,180,arrowDefs+`
+ <line x1="40" y1="140" x2="140" y2="140" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(90,158,'A',12)}
+ <line x1="140" y1="140" x2="240" y2="70" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(198,115,'B',12)}
+ <line x1="40" y1="140" x2="240" y2="70" stroke="${AC}" stroke-width="2.5" marker-end="url(#ahr)"/>${T(120,92,'R = A + B',12,AC)}`)}],
+4:[{cap:'الفرق بين الضرب القياسي (رقم) والاتجاهي (متجه عمودي)',svg:sv(320,180,arrowDefs+`
+ ${T(80,18,'Dot  A·B = AB cosθ',11,AX)}
+ <line x1="30" y1="110" x2="110" y2="110" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>
+ <line x1="30" y1="110" x2="90" y2="62" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>
+ <path d="M60 110 A30 30 0 0 0 54 92" fill="none" stroke="${GR}" stroke-width="1.5"/>${T(72,102,'θ',11)}
+ ${T(80,145,'الناتج: عدد',10,AC)}
+ <line x1="160" y1="20" x2="160" y2="160" stroke="${GR}" stroke-width="1"/>
+ ${T(245,18,'Cross  |A×B| = AB sinθ',11,AX)}
+ <line x1="180" y1="120" x2="260" y2="120" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(272,124,'A',11)}
+ <line x1="180" y1="120" x2="220" y2="72" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(212,66,'B',11)}
+ <line x1="180" y1="120" x2="180" y2="36" stroke="${AC}" stroke-width="2.5" marker-end="url(#ahr)"/>${T(180,28,'A×B',11,AC)}
+ ${T(245,150,'الناتج: متجه ⊥ للاتنين',10,AC)}`)}],
+5:[{cap:'قاعدة اليد اليمنى: لف من A إلى B، والإبهام في اتجاه A×B',svg:sv(320,180,arrowDefs+`
+ <ellipse cx="150" cy="115" rx="70" ry="28" fill="none" stroke="${GR}" stroke-width="1.5" stroke-dasharray="4 4"/>
+ <line x1="150" y1="115" x2="215" y2="98" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(228,96,'A',12)}
+ <line x1="150" y1="115" x2="176" y2="143" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(182,155,'B',12)}
+ <line x1="150" y1="115" x2="150" y2="30" stroke="${AC}" stroke-width="2.5" marker-end="url(#ahr)"/>${T(150,22,'A×B',12,AC)}
+ <path d="M205 132 A60 24 0 0 1 190 142" fill="none" stroke="${AC}" stroke-width="1.8" marker-end="url(#ahr)"/>
+ ${T(262,140,'لف A → B',10 ,TX)}`)}],
+6:[{cap:'الحركة بعجلة ثابتة: x-t منحنى، v-t خط مائل، a-t خط أفقي',svg:sv(320,180,`
+ ${T(55,150,'x',11 ,TX)}<line x1="20" y1="150" x2="100" y2="150" stroke="${GR}"/><line x1="20" y1="150" x2="20" y2="24" stroke="${GR}"/>
+ <path d="M20 150 Q55 145 92 60" fill="none" stroke="${AC}" stroke-width="2.5"/>${T(60,170,'x ∝ t²',10)}
+ ${T(185,150,'v',11 ,TX)}<line x1="150" y1="150" x2="230" y2="150" stroke="${GR}"/><line x1="150" y1="150" x2="150" y2="24" stroke="${GR}"/>
+ <line x1="150" y1="130" x2="222" y2="50" stroke="${AC}" stroke-width="2.5"/>${T(186,170,'v = v₀ + at',10)}
+ ${T(300,150,'a',11 ,TX)}<line x1="265" y1="150" x2="312" y2="150" stroke="${GR}"/><line x1="265" y1="150" x2="265" y2="24" stroke="${GR}"/>
+ <line x1="265" y1="90" x2="310" y2="90" stroke="${AC}" stroke-width="2.5"/>${T(288,170,'a ثابتة',10)}`)}],
+7:[{cap:'المقذوف: السرعة الأفقية ثابتة، والرأسية بتقل لفوق وتزيد لتحت',svg:sv(320,180,arrowDefs+`
+ <line x1="30" y1="150" x2="300" y2="150" stroke="${GR}" stroke-width="1.5"/>
+ <path d="M40 150 Q160 20 280 150" fill="none" stroke="${AC}" stroke-width="2.5"/>
+ <line x1="40" y1="150" x2="80" y2="150" stroke="${AX}" stroke-width="2" marker-end="url(#ah)"/>${T(60,168,'vx ثابتة',10)}
+ <line x1="160" y1="85" x2="200" y2="85" stroke="${AX}" stroke-width="2" marker-end="url(#ah)"/>${T(200,78,'vx',10)}
+ <circle cx="160" cy="85" r="3" fill="${AC}"/>${T(160,72,'أقصى ارتفاع',10,AC)}
+ <line x1="280" y1="150" x2="280" y2="120" stroke="${GR}" stroke-width="1"/>${T(280,168,'المدى R',10)}
+ ${T(206,62,'vy = 0',9,TX,'start')}`)}],
+8:[{cap:'مخطط القوى: الوزن لتحت، رد الفعل لأعلى، الدفع لقدام والاحتكاك لورا',svg:sv(320,180,arrowDefs+`
+ <line x1="40" y1="130" x2="280" y2="130" stroke="${GR}" stroke-width="2"/>
+ <rect x="120" y="90" width="80" height="40" rx="4" fill="${BG}" stroke="${AX}" stroke-width="2"/>
+ <line x1="160" y1="90" x2="160" y2="40" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(160,32,'N',12)}
+ <line x1="160" y1="130" x2="160" y2="172" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(146,158,'W = mg',11,AX,'end')}
+ <line x1="200" y1="110" x2="270" y2="110" stroke="${AC}" stroke-width="2.5" marker-end="url(#ahr)"/>${T(272,106,'F',11,AC,'start')}
+ <line x1="120" y1="110" x2="60" y2="110" stroke="${AC}" stroke-width="2.5" marker-end="url(#ahr)"/>${T(58,106,'f',11,AC,'end')}`)}],
+9:[{cap:'ماكينة أتوود: نفس الشد T على الكتلتين، والفرق في الوزن هو اللي بيعجّلهم',svg:sv(320,180,arrowDefs+`
+ <circle cx="160" cy="34" r="16" fill="none" stroke="${AX}" stroke-width="2"/>
+ <line x1="120" y1="34" x2="150" y2="34" stroke="${AX}" stroke-width="1.6"/>
+ <line x1="170" y1="34" x2="200" y2="34" stroke="${AX}" stroke-width="1.6"/>
+ <line x1="120" y1="34" x2="120" y2="90" stroke="${AX}" stroke-width="1.6"/>
+ <line x1="200" y1="34" x2="200" y2="80" stroke="${AX}" stroke-width="1.6"/>
+ <rect x="100" y="90" width="40" height="34" rx="4" fill="${BG}" stroke="${AX}" stroke-width="2"/>${T(120,112,'m₁',11)}
+ <rect x="180" y="80" width="40" height="34" rx="4" fill="${BG}" stroke="${AX}" stroke-width="2"/>${T(200,102,'m₂',11)}
+ <line x1="120" y1="90" x2="120" y2="60" stroke="${AC}" stroke-width="2" marker-end="url(#ahr)"/>${T(105,66,'T',11,AC)}
+ <line x1="200" y1="80" x2="200" y2="52" stroke="${AC}" stroke-width="2" marker-end="url(#ahr)"/>${T(215,60,'T',11,AC)}
+ <line x1="120" y1="124" x2="120" y2="160" stroke="${AX}" stroke-width="2" marker-end="url(#ah)"/>${T(120,172,'m₁g',10)}
+ <line x1="200" y1="114" x2="200" y2="160" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(200,172,'m₂g',10)}`)}],
+10:[{cap:'السطح المائل: الوزن لتحت، ورد الفعل عمودي على السطح',svg:sv(320,180,arrowDefs+`
+ <line x1="30" y1="150" x2="300" y2="150" stroke="${GR}" stroke-width="2"/>
+ <line x1="30" y1="150" x2="260" y2="55" stroke="${AX}" stroke-width="2"/>
+ <path d="M90 150 A60 60 0 0 0 84 128" fill="none" stroke="${GR}" stroke-width="1.5"/>${T(104,144,'θ',12)}
+ <g transform="rotate(-24 160 118)"><rect x="140" y="100" width="44" height="26" rx="3" fill="${BG}" stroke="${AX}" stroke-width="2"/></g>
+ <line x1="162" y1="112" x2="162" y2="168" stroke="${AX}" stroke-width="2.5" marker-end="url(#ah)"/>${T(162,178,'W',11)}
+ <line x1="162" y1="112" x2="196" y2="90" stroke="${AC}" stroke-width="2.5" marker-end="url(#ahr)"/>${T(206,86,'N',11,AC)}
+ ${T(250,120,'mg sinθ',10 ,TX)}`)}],
+11:[{cap:'الشغل = المساحة تحت منحنى القوة-الإزاحة، والطاقة بتتحول بين صورها',svg:sv(320,180,`
+ ${T(80,18,'Work = area',10,AX)}
+ <line x1="30" y1="140" x2="150" y2="140" stroke="${GR}"/><line x1="30" y1="140" x2="30" y2="34" stroke="${GR}"/>
+ ${T(90,158,'d',10)}${T(18,90,'F',10)}
+ <rect x="30" y="70" width="110" height="70" fill="${AC}" opacity=".14"/>
+ <line x1="30" y1="70" x2="140" y2="70" stroke="${AC}" stroke-width="2.5"/>
+ <line x1="140" y1="140" x2="140" y2="70" stroke="${GR}" stroke-dasharray="4 3"/>${T(90,120,'W = F·d',11,AC)}
+ ${T(245,18,'Energy',10,AX)}
+ <rect x="180" y="46" width="66" height="26" rx="6" fill="${BG}" stroke="${GR}"/>${T(213,64,'PE',11)}
+ <rect x="180" y="120" width="66" height="26" rx="6" fill="${BG}" stroke="${GR}"/>${T(213,138,'KE',11)}
+ <line x1="213" y1="74" x2="213" y2="116" stroke="${AC}" stroke-width="2" marker-end="url(#ahr)"/>${T(240,98,'سقوط',10 ,TX)}
+ <line x1="256" y1="116" x2="256" y2="74" stroke="${AC}" stroke-width="2" marker-end="url(#ahr)"/>${T(292,98,'صعود',10 ,TX)}`)}],
+12:[{cap:'حركة دائرية: v مماسية والمركزية F ناحية المركز',svg:sv(320,180,arrowDefs+`
+ <circle cx="120" cy="95" r="60" fill="none" stroke="${GR}" stroke-width="1.8"/>
+ <circle cx="120" cy="95" r="3" fill="${AX}"/>${T(120,128,'المركز',9,TX)}
+ <line x1="120" y1="95" x2="180" y2="95" stroke="${AX}" stroke-width="1.6" stroke-dasharray="4 3"/>${T(150,110,'r',10)}
+ <circle cx="180" cy="95" r="4" fill="${AC}"/>
+ <line x1="180" y1="95" x2="180" y2="45" stroke="${AC}" stroke-width="2.5" marker-end="url(#ahr)"/>${T(196,46,'v',12,AC)}
+ <line x1="180" y1="95" x2="132" y2="95" stroke="${AC}" stroke-width="2.5" marker-end="url(#ahr)"/>${T(150,84,'F = mv²/r',11,AC)}
+ <ellipse cx="255" cy="120" rx="52" ry="34" fill="none" stroke="${GR}" stroke-width="1.6"/>
+ <circle cx="225" cy="120" r="5" fill="${AC}"/>${T(225,142,'الشمس',9 ,TX)}
+ <circle cx="300" cy="108" r="3.5" fill="${AX}"/>`)}]
+};
+const CARD_FIGS={
+ '3-p21':FIGS[3][1],'3-p22':FIGS[3][1],'4-p4':FIGS[4][1],'4-p6':FIGS[4][0],'6-p1':FIGS[6][0]
+};
+const LS='phy111_v2';
+let state={};
+try{state=JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch(e){state={}}
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify(state))}catch(e){}};
+const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const SV=(d,sz)=>`<svg viewBox="0 0 24 24" width="${sz||17}" height="${sz||17}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ICON={
+ eq:SV('<path d="M4 8h16M4 16h16"/>'),
+ law:SV('<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="18" r="1.2"/>'),
+ tip:SV('<path d="M12 3l2.3 5.2 5.7.6-4.3 3.8 1.2 5.6L12 15.4 7.1 18.2l1.2-5.6L4 8.8l5.7-.6z"/>'),
+ mcq:SV('<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 015 .5c0 1.5-2.5 2-2.5 3.5"/><path d="M12 17h.01"/>'),
+ prob:SV('<path d="M4 20l4-1 10-10-3-3L5 16z"/><path d="M14 6l3 3"/>'),
+ essay:SV('<path d="M5 3h9l5 5v13H5z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h5"/>'),
+ home:SV('<path d="M4 11l8-7 8 7v9a1 1 0 01-1 1h-5v-6H10v6H5a1 1 0 01-1-1z"/>',21),
+ chapters:SV('<path d="M12 6.4C10.5 5.2 8.5 4.6 5 4.6v13.8c3.5 0 5.5.6 7 1.8 1.5-1.2 3.5-1.8 7-1.8V4.6c-3.5 0-5.5.6-7 1.8z"/><path d="M12 6.4v13.8"/>',21),
+ quiz:SV('<circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z"/>',21),
+ grade:SV('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',21),
+ fig:SV('<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="8.5" cy="8.5" r="1.2"/>'),
+ arw:SV('<path d="M15 6l-6 6 6 6"/>',18)
+};
+const TABS=[['home','الرئيسية'],['chapters','الشابترات'],['quiz','الكويز'],['grade','درجتي']];
+
+/* ---------- stats ---------- */
+const keyOf=(c,it)=>c.n+'-'+it.id;
+function allMcq(){let n=0;CH.forEach(c=>c.items.forEach(i=>{if(i.t==='mcq')n++}));return n}
+function mcqAnswered(){let n=0;CH.forEach(c=>c.items.forEach(i=>{if(i.t==='mcq'&&state[keyOf(c,i)]&&state[keyOf(c,i)].seen)n++}));return n}
+function mcqCorrect(){let n=0;CH.forEach(c=>c.items.forEach(i=>{if(i.t==='mcq'&&state[keyOf(c,i)]&&state[keyOf(c,i)].ok)n++}));return n}
+function chapStats(c){
+  const m=c.items.filter(i=>i.t==='mcq');
+  let a=0,ok=0;
+  m.forEach(i=>{const s=state[keyOf(c,i)];if(s&&s.seen){a++;if(s.ok)ok++}});
+  return {total:m.length,answered:a,correct:ok};
+}
+
+/* ---------- effects ---------- */
+let lastScore=0;
+function countUp(el,to){
+  const from=lastScore,t0=performance.now(),dur=520;
+  if(to===from){el.textContent=to;return}
+  function step(t){const k=Math.min(1,(t-t0)/dur);
+    el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-k,3)));
+    if(k<1)requestAnimationFrame(step);else{el.textContent=to;lastScore=to}}
+  requestAnimationFrame(step);
+}
+function paintBadge(){
+  const el=document.getElementById('scoreNow');
+  if(!el)return;
+  const chip=el.parentElement;
+  chip.classList.remove('pulse');void chip.offsetWidth;chip.classList.add('pulse');
+  countUp(el,mcqCorrect());
+  document.getElementById('scoreTot').textContent=allMcq();
+}
+function confetti(x,y){
+  const cols=['#3B5BDB','#5C7CFA','#E8697A','#F49AA6','#5BC8B0'];
+  for(let i=0;i<14;i++){
+    const d=document.createElement('i');d.className='conf';
+    const a=(Math.PI*2*i)/14+Math.random()*.6,r=55+Math.random()*70;
+    d.style.left=x+'px';d.style.top=y+'px';d.style.background=cols[i%cols.length];
+    d.style.setProperty('--dx',Math.cos(a)*r+'px');
+    d.style.setProperty('--dy',(Math.sin(a)*r-40)+'px');
+    d.style.setProperty('--rot',(Math.random()*720-360)+'deg');
+    d.style.animationDelay=(Math.random()*.08)+'s';
+    document.body.appendChild(d);setTimeout(()=>d.remove(),1200);
+  }
+}
+function ripple(el,ev){
+  const b=el.getBoundingClientRect(),s=document.createElement('span');
+  s.className='ripple';const size=Math.max(b.width,b.height);
+  s.style.width=s.style.height=size+'px';
+  s.style.left=((ev?ev.clientX-b.left:b.width/2)-size/2)+'px';
+  s.style.top=((ev?ev.clientY-b.top:b.height/2)-size/2)+'px';
+  el.appendChild(s);setTimeout(()=>s.remove(),650);
+}
+function revealAll(){
+  const box=document.getElementById('screen');
+  const els=box.querySelectorAll('.card,.dcard');
+  if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}
+  const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});
+  els.forEach(e=>io.observe(e));
+  setTimeout(()=>els.forEach(e=>{if(!e.classList.contains('in')&&e.getBoundingClientRect().top<innerHeight*1.1)e.classList.add('in')}),1200);
+}
+
+/* ---------- cards ---------- */
+function card(c,it,idx){
+  const id=it._k||keyOf(c,it);
+  const st=state[id]||{};
+  if(it.t==='mcq'){
+    let o='';
+    it.opts.forEach((op,i)=>{
+      let cls='opt';
+      if(st.seen){cls+=' locked';if(i===it.c)cls+=' right';else if(i===st.pick)cls+=' wrong';}
+      o+=`<div class="${cls}" data-q="${id}" data-i="${i}"><span class="k">${'ABCD'[i]||i+1}</span><span><span dir="ltr">${esc(op.t)}</span><span class="ar">${op.ar||''}</span></span></div>`;
+    });
+    return `<div class="card" id="c-${id}" style="transition-delay:${Math.min(idx*70,700)}ms">
+      <div class="qhead"><span class="qnum">س ${idx+1}</span><span class="tag">اختيار</span>${it.tag?`<span class="tag">${esc(it.tag)}</span>`:''}</div>
+      <div class="qen">${esc(it.q)}</div><div class="qar">${it.qar}</div>
+      <div class="opts">${o}</div>
+      <div class="exp${st.seen?' show':''}" id="e-${id}"><b>الإجابة الصح: <span dir="ltr">${esc(it.opts[it.c].t)}</span></b><br>${it.exp||''}${it.expEn?`<span class="en">${esc(it.expEn)}</span>`:''}</div></div>`;
+  }
+  const steps=(it.sol||[]).map(s=>`<div class="step">${s}</div>`).join('');
+  return `<div class="card" id="c-${id}" style="transition-delay:${Math.min(idx*70,700)}ms">
+    <div class="qhead"><span class="qnum">${it.t==='prob'?'م':'ق'} ${idx+1}</span><span class="tag">${it.t==='prob'?'مسألة محلولة':'مقالي'}</span>${it.tag?`<span class="tag">${esc(it.tag)}</span>`:''}</div>
+    <div class="qen">${esc(it.q)}</div><div class="qar">${it.qar}</div>
+    <button class="reveal" data-rev="${id}">${st.seen?'اخفي الحل':'اعرض الحل والإجابة'}</button>
+    <div class="sol${st.seen?' show':''}" id="s-${id}">${steps}${it.fin?`<div class="fin">${it.fin}</div>`:''}</div></div>`;
+}
+function buildRev(c){
+  const r=c.rev;let h=`<div class="rev"><div class="revhead"><span class="dot"></span>ريفجن سريع قبل الأسئلة</div>`;
+  if(r.intro)h+=`<p class="revintro">${r.intro}</p>`;
+  if(r.formulas&&r.formulas.length){
+    h+=`<div class="revsec"><div class="lbl"><i>${ICON.eq}</i> المعادلات المهمة</div><div class="fml">`;
+    r.formulas.forEach(f=>{h+=`<div class="fc"><b>${esc(f.f)}</b><span>${esc(f.d||'')}</span></div>`});
+    h+=`</div></div>`;
+  }
+  if(r.laws&&r.laws.length){
+    h+=`<div class="revsec"><div class="lbl"><i>${ICON.law}</i> القوانين بالكلام</div><ul class="laws">`;
+    r.laws.forEach(l=>{h+=`<li>${l}</li>`});h+=`</ul></div>`;
+  }
+  if(r.tips&&r.tips.length){
+    h+=`<div class="revsec"><div class="lbl"><i>${ICON.tip}</i> نصايح للحل</div><ol class="tips">`;
+    r.tips.forEach(t=>{h+=`<li>${t}</li>`});h+=`</ol></div>`;
+  }
+  const fl=(typeof FIGS!=='undefined'&&FIGS[c.n])||[];
+  if(fl.length){
+    h+=`<div class="revsec"><div class="lbl"><i>${ICON.fig}</i> صور الشرح</div><div class="figs">`;
+    fl.forEach(f=>{h+=`<figure class="fig">${f.svg}<figcaption>${f.cap}</figcaption></figure>`});
+    h+=`</div></div>`;
+  }
+  if(r.ex)h+=`<div class="ex"><b>مثال سريع</b>${r.ex}</div>`;
+  return h+`</div>`;
+}
+
+
+/* ---------- chapter deep explanation ---------- */
+function fcList(arr){return `<div class="dform">${arr.map(f=>`<div class="fc"><b>${f}</b></div>`).join('')}</div>`}
+function opCard(o){
+  const vec=o.out==='Vector';
+  let h=`<div class="dcard"><div class="dhead"><span class="dn2">${o.n}</span>
+    <div class="dt"><b>${o.ar}</b><em>${o.en}</em></div>
+    <span class="dbadge ${vec?'vec':'sca'}">${o.out}</span></div>`;
+  if(o.keys)h+=`<div class="dlead">${o.lead||''}</div><div class="dkeys">${o.keys.map(k=>`<span>${k}</span>`).join('')}</div>`;
+  if(o.marks)h+=`<div class="dmarks">${o.marks}</div>`;
+  if(o.f)h+=fcList(o.f);
+  if(o.fnote)h+=`<p class="dnote2">${o.fnote}</p>`;
+  if(o.ex)h+=`<div class="dex"><div class="lbl">${o.exlbl||'مثال'}</div>${o.ex.map(x=>`<div class="st">${x}</div>`).join('')}${o.exfin?`<div class="fin">${o.exfin}</div>`:''}</div>`;
+  if(o.sub)h+=`<div class="dsub"><b>${o.sub.t}</b>${fcList(o.sub.f)}${o.sub.note?`<p class="dnote2">${o.sub.note}</p>`:''}</div>`;
+  if(o.note)h+=`<div class="dnote"><span class="ic">${ICON.tip}</span><span>${o.note}</span></div>`;
+  return h+'</div>';
+}
+function buildDeep(c){
+  const d=c.deep; if(!d)return '';
+  let h=`<div class="dwrap"><div class="dtop"><div class="dttl"><span class="dot"></span>${d.title}</div>
+    <p class="dintro">${d.intro}</p><div class="didx">${d.idx.map(([id,l])=>`<button class="dchip" data-go="${id}">${l}</button>`).join('')}</div></div>`;
+  d.secs.forEach(s=>{
+    h+=`<div class="dsec" id="d-${s.id}"><span class="dn">${s.n}</span>${s.t}</div>`;
+    if(s.ops)h+=s.ops.map(opCard).join('');
+    if(s.tbl)h+=`<div class="dcard"><div class="dtbl">${s.tbl.map(([nm,sym,res])=>
+      `<div class="dtr3"><span class="nm">${nm}</span><span class="sym">${sym}</span>
+       <span class="dbadge ${res==='Vector'?'vec':'sca'}">${res}</span></div>`).join('')}</div>
+      ${s.memo?`<div class="dmem"><div class="lbl">${s.memot}</div>${s.memo.map(m=>`<div class="mi">${m}</div>`).join('')}</div>`:''}</div>`;
+    if(s.q)h+=`<div class="dcard"><p class="dlead">${s.lead}</p><button class="dbtn" id="dqBtn">غطّي الإجابات</button>
+      <div class="dtbl q2" id="dqTbl"><div class="dtr h"><span class="q">لو السؤال قال</span><span class="a">المطلوب منك</span></div>
+      ${s.q.map(([q,a])=>`<div class="dtr"><span class="q">${q}</span><span class="a">${a}</span></div>`).join('')}</div></div>`;
+    if(s.laws)h+=`<div class="dcard">${s.laws.map(l=>`<div class="dlaw"><div class="dlh"><b>${l.ar}</b><em>${l.t}</em></div>
+      ${fcList(l.f)}${l.note?`<p class="dnote2">${l.note}</p>`:''}</div>`).join('')}</div>`;
+    if(s.dot||s.cross)h+=`<div class="dcard">
+      ${s.dot?`<div class="dlh"><b>Dot Product</b></div>${fcList(s.dot)}`:''}
+      ${s.cross?`<div class="dlh" style="margin-top:12px"><b>Cross Product</b></div>${fcList(s.cross)}`:''}
+      ${s.note?`<div class="dnote"><span class="ic">${ICON.tip}</span><span>${s.note}</span></div>`:''}</div>`;
+  });
+  return h+'</div>';
+}
+
+/* ---------- screens ---------- */
+function row(o){ // {num,title,sub,open,attrs,extra}
+  return `<div class="row ${o.cls||''}" ${o.attrs||''}>
+    <div class="num">${o.num}</div>
+    <div class="txt"><b>${o.title}</b><span>${o.sub||''}</span>${o.extra||''}</div>
+    <div class="arw">${ICON.arw}</div></div>`;
+}
+function scrHome(){
+  const total=allMcq(),ans=mcqAnswered(),ok=mcqCorrect(),pct=total?Math.round(ans/total*100):0;
+  const C=2*Math.PI*40, off=C-(C*pct/100);
+  let h=`<div class="screen"><div class="hero">
+    <h1>أهلاً يا هندسة</h1>
+    <p>كل أسئلة وأمثلة PHY111 من شابتر ١ لـ ٦، بالترجمة والشرح.</p>
+    <div class="ringwrap">
+      <div class="ring"><svg width="92" height="92"><circle cx="46" cy="46" r="40" stroke="rgba(59,91,219,.16)" stroke-width="8" fill="none"/>
+        <circle cx="46" cy="46" r="40" stroke="#3B5BDB" stroke-width="8" fill="none" stroke-linecap="round"
+          stroke-dasharray="${C}" stroke-dashoffset="${off}" style="transition:stroke-dashoffset .8s"/></svg>
+        <div class="pct">${pct}%</div></div>
+      <div class="stats">
+        <div class="stat"><b>${total}</b><span>سؤال اختيار</span></div>
+        <div class="stat"><b>${ok}</b><span>إجابة صح</span></div>
+        <div class="stat"><b>${ans-ok}</b><span>إجابة غلط</span></div>
+        <div class="stat"><b>${total-ans}</b><span>لسه فاضل</span></div>
+      </div>
+    </div></div>
+    <button class="cta" data-open="set" data-n="all" data-type="mcq">ابدأ الكويز الشامل</button>
+    <div class="h2row">الشابترات<span class="ln"></span></div>`;
+  CH.forEach(c=>{
+    const s=chapStats(c);
+    h+=row({num:c.num,cls:c.n%2===0?'coral':'',title:c.short,sub:`${c.en.replace('Chapter ','شابتر ')}`,
+      extra:`<div class="mini"><i style="width:${s.total?Math.round(s.answered/s.total*100):0}%"></i></div>`,
+      attrs:`data-open="chapter" data-n="${c.n}"`});
+  });
+  return h+`</div>`;
+}
+function scrChapters(){
+  let h=`<div class="screen"><div class="h2row">اختار الشابتر<span class="ln"></span></div>`;
+  CH.forEach(c=>{
+    const s=chapStats(c);
+    h+=row({num:c.num,cls:c.n%2===0?'coral':'',title:c.short,sub:`${s.total} سؤال اختيار · ${c.items.filter(i=>i.t==='prob').length} مسألة · ${c.items.filter(i=>i.t==='essay').length} مقالي`,
+      extra:`<div class="mini"><i style="width:${s.total?Math.round(s.answered/s.total*100):0}%"></i></div>`,
+      attrs:`data-open="chapter" data-n="${c.n}"`});
+  });
+  return h+`</div>`;
+}
+function scrChapter(n){
+  const c=CH.find(x=>x.n===n)||CH[0];
+  const s=chapStats(c);
+  const mcq=c.items.filter(i=>i.t==='mcq').length,pr=c.items.filter(i=>i.t==='prob').length,es=c.items.filter(i=>i.t==='essay').length;
+  let h=`<div class="screen">${buildRev(c)}${buildDeep(c)}${c.n===1?`<div class="dcard in" data-open="chapter" data-n="2" style="display:flex;align-items:center;gap:11px;padding:13px 15px;cursor:pointer"><div style="flex:1"><b style="font-size:.87rem">شرح المتجهات الكامل</b><div style="font-size:.75rem;color:var(--ink2);margin-top:2px">موجود في شابتر ٢ · المتجهات — الجمع والطرح و Dot و Cross</div></div><span style="color:rgba(27,36,48,.3)">${ICON.arw}</span></div>`:''}
+    <div class="h2row">أسئلة الشابتر<span class="ln"></span><span style="font-size:.72rem">${s.correct}/${s.total} صح</span></div>`;
+  if(mcq)h+=row({num:mcq,title:'أسئلة اختيار من متعدد',sub:'اختر إجابتك ويظهر الصح فورًا',attrs:`data-open="set" data-n="${c.n}" data-type="mcq"`});
+  if(pr)h+=row({num:pr,title:'أمثلة ومسائل محلولة',sub:'كل الحل بالخطوات',attrs:`data-open="set" data-n="${c.n}" data-type="prob"`});
+  if(es)h+=row({num:es,title:'أسئلة مقالية',sub:'إجابة نموذجية وشرح',attrs:`data-open="set" data-n="${c.n}" data-type="essay"`});
+  return h+`</div>`;
+}
+function scrSet(n,type){
+  let c,items;
+  if(n==='all'){
+    c={n:'all',short:'كويز شامل',num:'★'};
+    items=[];
+    CH.forEach(ch=>ch.items.forEach(i=>{if(i.t===type)items.push(Object.assign({},i,{_k:keyOf(ch,i)}))}));
+  }else{
+    c=CH.find(x=>x.n===n)||CH[0];
+    items=c.items.filter(i=>i.t===type);
+  }
+  const label=type==='mcq'?'أسئلة اختيار':type==='prob'?'مسائل محلولة':'أسئلة مقالية';
+  let h=`<div class="screen"><div class="h2row">${items.length} ${label}<span class="ln"></span></div>`;
+  if(!items.length)h+=`<div class="empty">مفيش أسئلة هنا.</div>`;
+  items.forEach((it,i)=>h+=card(c,it,i));
+  return h+`</div>`;
+}
+function scrQuiz(){
+  let h=`<div class="screen"><div class="hero"><h1>الكويز</h1><p>اختار كويز شامل على الست شابترات، أو كويز لكل شابتر لوحده.</p></div>
+    <button class="cta" data-open="set" data-n="all" data-type="mcq">كويز شامل · ${allMcq()} سؤال</button>
+    <div class="h2row">كويز شابتر شابتر<span class="ln"></span></div>`;
+  CH.forEach(c=>{
+    const s=chapStats(c);
+    h+=row({num:c.num,cls:c.n%2===0?'coral':'',title:'شابتر '+c.num+' · '+c.short,sub:`${s.correct}/${s.total} صح`,
+      extra:`<div class="mini"><i style="width:${s.total?Math.round(s.answered/s.total*100):0}%"></i></div>`,
+      attrs:`data-open="set" data-n="${c.n}" data-type="mcq"`});
+  });
+  return h+`</div>`;
+}
+function scrGrade(){
+  const total=allMcq(),ans=mcqAnswered(),ok=mcqCorrect();
+  const pct=total?Math.round(ok/total*100):0;
+  let h=`<div class="screen"><div class="hero"><h1>درجتي</h1><p>${ok} صح من ${total} · جاوبت ${ans} سؤال.</p>
+    <div class="ringwrap"><div class="ring"><svg width="92" height="92">
+      <circle cx="46" cy="46" r="40" stroke="rgba(59,91,219,.16)" stroke-width="8" fill="none"/>
+      <circle cx="46" cy="46" r="40" stroke="#3B5BDB" stroke-width="8" fill="none" stroke-linecap="round"
+        stroke-dasharray="${2*Math.PI*40}" stroke-dashoffset="${2*Math.PI*40-(2*Math.PI*40*pct/100)}"/></svg>
+      <div class="pct">${pct}%</div></div>
+      <div class="stats"><div class="stat"><b>${ok}</b><span>صح</span></div><div class="stat"><b>${ans-ok}</b><span>غلط</span></div></div>
+    </div></div>
+    <div class="h2row">التقدم في كل شابتر<span class="ln"></span></div>`;
+  CH.forEach(c=>{
+    const s=chapStats(c);
+    h+=`<div class="card in" style="padding:13px 14px">
+      <div style="display:flex;align-items:center;gap:10px">
+        <div class="qnum" style="font-size:.8rem">${c.num}</div>
+        <div style="flex:1"><b style="font-size:.88rem">${c.short}</b>
+          <div class="mini"><i style="width:${s.total?Math.round(s.answered/s.total*100):0}%"></i></div></div>
+        <div style="font-size:.76rem;color:var(--dim)">${s.correct}/${s.total}</div>
+      </div></div>`;
+  });
+  h+=`<button class="cta ghost" id="resetBtn" style="margin-top:14px">ابدأ من الأول (تصفير النتيجة)</button></div>`;
+  return h;
+}
+
+/* ---------- router ---------- */
+let tab='home', stack=[];
+const TITLES={home:'الرئيسية',chapters:'الشابترات',quiz:'الكويز',grade:'درجتي'};
+function screenFor(s){
+  if(s.name==='home')return scrHome();
+  if(s.name==='chapters')return scrChapters();
+  if(s.name==='quiz')return scrQuiz();
+  if(s.name==='grade')return scrGrade();
+  if(s.name==='chapter')return scrChapter(s.p.n);
+  if(s.name==='set')return scrSet(s.p.n,s.p.type);
+  return scrHome();
+}
+function titleFor(s){
+  if(s.name==='chapter'){const c=CH.find(x=>x.n===s.p.n);return c?('شابتر '+c.num+' · '+c.short):'شابتر';}
+  if(s.name==='set'){
+    const t=s.p.type==='mcq'?'أسئلة اختيار':s.p.type==='prob'?'مسائل محلولة':'أسئلة مقالية';
+    if(s.p.n==='all')return 'كويز شامل';
+    const c=CH.find(x=>x.n===s.p.n);return (c?('شابتر '+c.num):'')+' · '+t;
+  }
+  return TITLES[s.name]||'PHY111';
+}
+function render(dir){
+  const s=stack.length?stack[stack.length-1]:{name:tab};
+  const box=document.getElementById('screen');
+  box.innerHTML=screenFor(s);
+  box.className='';
+  void box.offsetWidth;
+  box.className=dir==='back'?'screen back':'screen';
+  document.getElementById('ttl').textContent=titleFor(s);
+  document.getElementById('backBtn').classList.toggle('on',stack.length>0);
+  document.querySelectorAll('.tabbtn').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab&&!stack.length));
+  wire(box);
+  revealAll();
+  paintBadge();
+  const sc=document.getElementById('screen');if(sc)sc.scrollTop=0;
+}
+function openTab(t){tab=t;stack=[];render('tab')}
+function push(name,p){stack.push({name,p});render('push')}
+function back(){if(stack.length){stack.pop();render('back')}}
+
+function wire(box){
+  box.querySelectorAll('[data-open]').forEach(el=>{
+    el.onclick=(ev)=>{
+      ripple(el,ev);
+      const k=el.dataset.open;
+      if(k==='chapter')push('chapter',{n:+el.dataset.n});
+      else if(k==='set')push('set',{n:el.dataset.n==='all'?'all':+el.dataset.n,type:el.dataset.type});
+    };
+  });
+  box.querySelectorAll('.opt').forEach(el=>{
+    el.onclick=(ev)=>{
+      ripple(el,ev);
+      const id=el.dataset.q,i=+el.dataset.i;
+      if(state[id]&&state[id].seen)return;
+      let item=null;
+      CH.forEach(ch=>ch.items.forEach(it=>{if(keyOf(ch,it)===id)item=it}));
+      if(!item)return;
+      state[id]={seen:true,pick:i,ok:i===item.c};save();
+      const cbox=document.getElementById('c-'+id);
+      cbox.querySelectorAll('.opt').forEach((o,j)=>{
+        o.classList.add('locked');
+        if(j===item.c)o.classList.add('right');else if(j===i)o.classList.add('wrong');
+      });
+      document.getElementById('e-'+id).classList.add('show');
+      if(i===item.c){const r=el.getBoundingClientRect();confetti(r.left+r.width/2,r.top+r.height/2)}
+      paintBadge();
+    };
+  });
+  box.querySelectorAll('[data-rev]').forEach(b=>{
+    b.onclick=(ev)=>{
+      ripple(b,ev);
+      const id=b.dataset.rev,s=document.getElementById('s-'+id);
+      const open=s.classList.toggle('show');
+      b.textContent=open?'اخفي الحل':'اعرض الحل والإجابة';
+      if(open){if(!state[id])state[id]={};state[id].seen=true;state[id].rev=true;save();}
+    };
+  });
+  box.querySelectorAll('[data-go]').forEach(b=>{
+    b.onclick=()=>{const t=document.getElementById('d-'+b.dataset.go); if(t)t.scrollIntoView({behavior:'smooth',block:'start'})};
+  });
+  const dq=box.querySelector('#dqBtn');
+  if(dq)dq.onclick=()=>{const t=box.querySelector('#dqTbl'); if(!t)return;
+    const on=t.classList.toggle('blur'); dq.textContent=on?'اظهر الإجابات':'غطّي الإجابات'};
+  const rb=box.querySelector('#resetBtn');
+  if(rb)rb.onclick=()=>{state={};save();render('tab')};
+}
+
+/* ---------- boot ---------- */
+document.getElementById('tabbar').innerHTML=TABS.map(([k,l])=>
+  `<button class="tabbtn" data-tab="${k}"><span class="ic">${ICON[k]}</span>${l}</button>`).join('');
+document.querySelectorAll('.tabbtn').forEach(b=>b.onclick=()=>openTab(b.dataset.tab));
+document.getElementById('backBtn').onclick=back;
+
+render('tab');
+</script>
+</body>
+</html>
